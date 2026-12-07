@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="World History Unit 4 study site: Age of Maritime Exploration and Colonization, with a study guide, flashcards, practice tests and a mock exam.">
+<title>Unit 4 Exploration Prep</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Gochi+Hand&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: sticky tab bar over a single 860px reading column; same marker-blue + red-pen system as the chemistry study pages */
+:root{
+  --paper:#F4F6F9; --card:#FFFFFF; --ink:#141C2E; --muted:#596379; --line:#D8DEE8; --tint:#E8EDFB;
+  --marker:#1C3BD4; --redpen:#D3263A; --heat:#C25A0B; --good:#1C8048; --goodbg:#E3F4EA; --bad:#B4232F; --badbg:#FBE6E8; --warn:#9A6408; --warnbg:#FBF1DC;
+  --bar:#8C99B3;
+  --f-display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --f-body:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+  --f-hand:"Gochi Hand", "Comic Sans MS", cursive;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0E131E; --card:#161D2B; --ink:#E5E9F1; --muted:#9BA5B9; --line:#2A3448; --tint:#1A2442;
+  --marker:#8AA1FF; --redpen:#FF7185; --heat:#FF9A4D; --good:#5FD093; --goodbg:#11291D; --bad:#FF7F8A; --badbg:#2E1418; --warn:#E8B55A; --warnbg:#2B2112;
+  --bar:#6C7894; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --paper:#0E131E; --card:#161D2B; --ink:#E5E9F1; --muted:#9BA5B9; --line:#2A3448; --tint:#1A2442;
+  --marker:#8AA1FF; --redpen:#FF7185; --heat:#FF9A4D; --good:#5FD093; --goodbg:#11291D; --bad:#FF7F8A; --badbg:#2E1418; --warn:#E8B55A; --warnbg:#2B2112;
+  --bar:#6C7894; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:24px 80px}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,6vw,46px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:28px;font-weight:800;letter-spacing:-.01em}
+h3{font-size:20px;font-weight:600}
+p{margin:0}
+.mono,code{font-family:var(--f-mono);font-size:.9em}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.hand{font-family:var(--f-hand);color:var(--redpen);font-size:1.25em;line-height:1.2}
+.muted{color:var(--muted)}
+a{color:var(--marker)}
+:focus-visible{outline:3px solid var(--marker);outline-offset:2px;border-radius:4px}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.bar-in{max-width:860px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar-in::-webkit-scrollbar{display:none}
+.tab{flex:none;border:0;background:none;color:var(--muted);font:700 15px var(--f-body);padding:14px 12px 12px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+.tab .n{font-family:var(--f-mono);font-weight:400;font-size:12px;margin-right:6px;opacity:.8}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--marker)}
+.tab:hover{color:var(--ink)}
+
+.stack{display:flex;flex-direction:column;gap:20px}
+.panel{display:flex;flex-direction:column;gap:28px} .panel[hidden]{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.lede{font-size:19px;max-width:62ch}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.grid2>*{min-width:0}
+
+.btn{font:700 15px var(--f-body);border-radius:8px;padding:10px 16px;cursor:pointer;border:2px solid var(--marker);background:var(--marker);color:var(--card)}
+.btn.ghost{background:transparent;color:var(--marker)}
+
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-left:3px solid var(--line);margin-left:10px}
+.steps li{position:relative;padding:0 0 22px 26px}
+.steps li::before{content:attr(data-n);position:absolute;left:-15px;top:0;width:27px;height:27px;border-radius:50%;background:var(--card);border:3px solid var(--marker);color:var(--marker);font:700 13px var(--f-mono);display:grid;place-items:center}
+.steps li.red::before{border-color:var(--redpen);color:var(--redpen)}
+.steps .time{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.steps h3{margin-bottom:4px}
+
+.topic a{flex:1;text-decoration:none;color:inherit;cursor:pointer} .topic a b{color:var(--marker)} .topic a:hover b{text-decoration:underline} .brow a{color:var(--marker);font-weight:700;text-decoration:none} .brow a:hover{text-decoration:underline} .topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.topic{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.topic input{margin-top:6px;width:18px;height:18px;accent-color:var(--marker);flex:none}
+.topic b{display:block}
+.topic span{font-size:15px;color:var(--muted)}
+
+.toc{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:700 14px var(--f-body);text-decoration:none;color:var(--marker);background:var(--tint);padding:6px 12px;border-radius:999px}
+.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:70px;padding-top:12px;border-top:2px solid var(--line)}
+.sec>h2 .num{font-family:var(--f-mono);font-size:15px;color:var(--redpen);font-weight:600;display:block;margin-bottom:4px;letter-spacing:.04em}
+.sec ul,.sec ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+.must{background:var(--tint);border-radius:8px;padding:14px 16px}
+.must>b:first-child{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--marker);margin-bottom:6px}
+.trap{border:2px dashed var(--redpen);border-radius:8px;padding:12px 16px}
+.trap b:first-child{color:var(--redpen)}
+.eq{font-family:var(--f-mono);font-size:17px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;overflow-x:auto;white-space:nowrap}
+.eq .hi{color:var(--marker);font-weight:600}
+.eq.wrap-ok{white-space:normal}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--paper)}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.fig{display:flex;flex-wrap:wrap;gap:16px;justify-content:flex-start}
+.fig figure{margin:0;display:flex;flex-direction:column;gap:6px;align-items:center;min-width:0}
+.fig figcaption{font-size:14px;color:var(--muted);text-align:center;max-width:300px}
+svg{max-width:100%;height:auto}
+details.work{background:var(--card);border:1px solid var(--line);border-radius:8px}
+details.work summary{cursor:pointer;padding:12px 16px;font-weight:700}
+details.work>div{padding:0 16px 14px;display:flex;flex-direction:column;gap:8px}
+.ans{font-family:var(--f-mono);font-weight:600;color:var(--good)}
+
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.q .qh{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.q .qn{font-family:var(--f-mono);font-weight:600;color:var(--marker)}
+.q .tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.q .stem{font-weight:700}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opts.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;min-width:0}
+.opt input{margin-top:5px;accent-color:var(--marker);flex:none}
+.opt:has(input:checked){border-color:var(--marker);background:var(--tint)}
+.opt.right{border-color:var(--good);background:var(--goodbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.numin{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.numin input{font:600 17px var(--f-mono);width:150px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.builder{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.builder label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700;color:var(--muted)}
+.builder select,.builder input{font:600 16px var(--f-mono);padding:7px 8px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+textarea{width:100%;min-height:90px;font:16px var(--f-body);padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);resize:vertical}
+.fb{border-radius:8px;padding:10px 14px;font-size:15px}
+.fb.ok{background:var(--goodbg);border-left:4px solid var(--good)}
+.fb.no{background:var(--badbg);border-left:4px solid var(--bad)}
+.fb.info{background:var(--tint);border-left:4px solid var(--marker)}
+.fb b{display:block}
+.points{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.points label{display:flex;gap:8px;align-items:flex-start;font-size:15px}
+.points input{margin-top:4px;accent-color:var(--good)}
+.part-h{display:flex;flex-direction:column;gap:6px;padding-top:8px}
+.score{display:flex;flex-wrap:wrap;gap:12px}
+.score .s{flex:1 1 150px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.score .s .v{font:800 34px var(--f-display);font-variant-numeric:tabular-nums}
+.score .s .l{font-size:13px;color:var(--muted)}
+.bars{display:flex;flex-direction:column;gap:8px}
+.brow{display:grid;grid-template-columns:minmax(120px,200px) 1fr 52px;gap:10px;align-items:center;font-size:14px}
+.brow .track{height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+.brow .fill{height:100%;border-radius:5px}
+.brow .pct{font-family:var(--f-mono);text-align:right}
+.timer{font:600 15px var(--f-mono);color:var(--muted)}
+
+.fc-wrap{display:flex;flex-direction:column;gap:14px}
+.fc{min-height:240px;perspective:1200px;cursor:pointer;border:0;background:none;padding:0;text-align:inherit;color:inherit;font:inherit}
+.fc-in{position:relative;width:100%;min-height:240px;transition:transform .45s;transform-style:preserve-3d}
+.fc.flip .fc-in{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fc-face.back{transform:rotateY(180deg);border-color:var(--marker)}
+.fc-face .big{font:700 22px var(--f-display);text-wrap:balance}
+@media (prefers-reduced-motion: reduce){.fc-in{transition:none}}
+@media (max-width:520px){body{font-size:16px}.brow{grid-template-columns:1fr 52px}.brow .track{grid-column:1/-1;grid-row:2}}
+
+.tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-left:3px solid var(--line);margin-left:6px}
+.tl li{position:relative;padding:0 0 14px 22px;display:flex;flex-direction:column;gap:2px}
+.tl li::before{content:"";position:absolute;left:-8px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--card);border:3px solid var(--marker)}
+.tl b{font-family:var(--f-mono);font-size:14px;color:var(--redpen)}
+.defs{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 16px;font-size:15px}
+.defs b{font-family:var(--f-mono);color:var(--marker);margin-right:6px}
+.matchgrid,.sortgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px}
+.mrow,.srow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;font-weight:700;min-width:0}
+.mrow select{font:600 16px var(--f-mono);padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.mrow.right,.srow.right{border-color:var(--good);background:var(--goodbg)}
+.mrow.wrong,.srow.wrong{border-color:var(--bad);background:var(--badbg)}
+.seg{display:flex;gap:4px;flex:none}
+.seg label{cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;font:700 13px var(--f-body);padding:5px 9px;border-radius:6px;border:1px solid var(--line);color:var(--muted)}
+.seg input:checked+span{background:var(--marker);border-color:var(--marker);color:var(--card)}
+.seg input:focus-visible+span{outline:3px solid var(--marker);outline-offset:2px}
+.fc,.fc-in{min-height:260px}
+@media (max-width:620px){
+  .tw.cards{border:0;background:none;overflow:visible}
+  .tw.cards table,.tw.cards tbody,.tw.cards tr,.tw.cards td{display:block;width:auto}
+  .tw.cards thead{display:none}
+  .tw.cards tr{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 0;margin-bottom:10px}
+  .tw.cards td{border:0;padding:5px 14px}
+  .tw.cards td[data-l]:not([data-l=""])::before{content:attr(data-l);display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+}
+</style>
+
+<nav class="bar" aria-label="Sections">
+  <div class="bar-in" role="tablist">
+    <button class="tab" role="tab" data-tab="plan"><span class="n">0</span>Study plan</button>
+    <button class="tab" role="tab" data-tab="pre"><span class="n">1</span>Pre-test</button>
+    <button class="tab" role="tab" data-tab="guide"><span class="n">2</span>Study guide</button>
+    <button class="tab" role="tab" data-tab="cards"><span class="n">3</span>Flashcards</button>
+    <button class="tab" role="tab" data-tab="post"><span class="n">4</span>Post-test</button>
+    <button class="tab" role="tab" data-tab="exam"><span class="n">5</span>Mock exam</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ================= PLAN ================= -->
+<section class="panel" data-panel="plan">
+  <div class="stack">
+    <span class="eyebrow">World History (H) · Unit 4 · Age of Maritime Exploration and Colonization</span>
+    <h1>Everything for the Unit 4 test</h1>
+    <p class="lede">Built from the two Unit 4 assignments on the class page (the Maritime Exploration Webquest and the Columbian Exchange slides) and every website they link to. Follow the steps in order.</p>
+  </div>
+
+  <ol class="steps">
+    <li data-n="1"><h3>Take the pre-test</h3><p class="time">about 10 min</p><p>15 multiple-choice questions before you study. Your score is saved here and shows which topics need the most time.</p></li>
+    <li data-n="2"><h3>Work through the study guide</h3><p class="time">75–90 min</p><p>Nine sections plus a timeline and vocabulary list. Each section ends with the matching Webquest questions. Try answering out loud before opening the model answer.</p></li>
+    <li data-n="3"><h3>Drill the flashcards</h3><p class="time">15 min</p><p>Names, dates, and the Old World / New World items are the easiest points to lose.</p></li>
+    <li data-n="4"><h3>Take the post-test</h3><p class="time">10 min</p><p>Same topics, new questions, with your before and after scores side by side.</p></li>
+    <li data-n="5" class="red"><h3>Take the mock exam like the real thing</h3><p class="time">45–60 min</p><p>Five parts: multiple choice, vocabulary matching, a Columbian Exchange sort, short answers, and one essay. No notes.</p></li>
+    <li data-n="6"><h3>Fix your misses, then sleep</h3><p class="time">15 min tonight, 10 min tomorrow</p><p>Reread the guide section for every miss. Tomorrow morning, read only the <a href="#s-cram" data-jump="s-cram">cram card</a>.</p></li>
+  </ol>
+
+  <div class="stack">
+    <h2>What you need to know</h2>
+    <p class="muted">Click a topic to jump to it in the study guide. Tick the box when you can do it without looking. Your ticks are saved in this browser.</p>
+    <div class="topics" id="topicList"></div>
+  </div>
+
+  <div class="fb info"><b>Where this came from</b>The Unit 4 topic on the class page holds two assignments. The Webquest links to the Library of Congress, the Mariners' Museum, Fordham University's sourcebook, and HISTORY. The Columbian Exchange slides link to Gilder Lehrman (Alfred Crosby's essay), Khan Academy, Wikipedia, and PBS LearningMedia. No review sheet or test date is posted yet, so the mock exam copies the style of your teacher's earlier review (vocabulary to define plus big questions) and the Webquest's analysis questions. One Library of Congress page (Spanish and Portuguese Exploration) blocked automated reading, so the Cortés, Pizarro, and Ponce de León facts come from standard history. Check them against your class notes.</div>
+</section>
+
+<!-- ================= PRE-TEST ================= -->
+<section class="panel" data-panel="pre" hidden>
+  <div class="stack">
+    <span class="eyebrow">Step 1 · Before studying</span>
+    <h1>Pre-test</h1>
+    <p class="lede">Answer all 15 without notes, then submit. Guessing is fine. The point is to find your weak spots.</p>
+  </div>
+  <div class="stack" id="preQ"></div>
+  <div class="row"><button class="btn" id="preSubmit">Submit pre-test</button><button class="btn ghost" id="preReset">Start over</button></div>
+  <div class="stack" id="preResult"></div>
+</section>
+
+<!-- ================= GUIDE ================= -->
+<section class="panel" data-panel="guide" hidden>
+  <div class="stack">
+    <span class="eyebrow">Step 2 · Learn it</span>
+    <h1>Study guide</h1>
+    <p class="lede">Read each section, then answer its Webquest questions out loud before opening the model answers. Red dashed boxes are traps that cost points.</p>
+    <nav class="toc" aria-label="Guide sections">
+      <a class="chip" href="#s-time" data-jump="s-time">Timeline</a>
+      <a class="chip" href="#s-motives" data-jump="s-motives">1 Why explore?</a>
+      <a class="chip" href="#s-tech" data-jump="s-tech">2 Technology &amp; risks</a>
+      <a class="chip" href="#s-rivalry" data-jump="s-rivalry">3 Spain vs. Portugal</a>
+      <a class="chip" href="#s-columbus" data-jump="s-columbus">4 Columbus &amp; the Taíno</a>
+      <a class="chip" href="#s-explorers" data-jump="s-explorers">5 Cabot, Vespucci, Magellan</a>
+      <a class="chip" href="#s-conquest" data-jump="s-conquest">6 Conquistadors</a>
+      <a class="chip" href="#s-colonies" data-jump="s-colonies">7 Colonization</a>
+      <a class="chip" href="#s-exchange" data-jump="s-exchange">8 Columbian Exchange</a>
+      <a class="chip" href="#s-analysis" data-jump="s-analysis">9 Writing the big answers</a>
+      <a class="chip" href="#s-vocab" data-jump="s-vocab">Vocabulary</a>
+      <a class="chip" href="#s-cram" data-jump="s-cram">Cram card</a>
+    </nav>
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="sec" id="s-time">
+    <h2><span class="num">START HERE</span>Timeline of the unit</h2>
+    <p>Most exam questions hang on putting these in order. Notice the pattern: Portugal goes east around Africa, Spain goes west across the Atlantic, then everyone else follows.</p>
+    <ol class="tl">
+      <li><b>1394–1460</b><span>Prince Henry the Navigator sponsors Portuguese voyages down the West African coast.</span></li>
+      <li><b>1453</b><span>The Ottoman Turks capture Constantinople. Overland trade routes to Asia get harder and more expensive.</span></li>
+      <li><b>1488</b><span>Bartolomeu Dias (Portugal) rounds the Cape of Good Hope at the southern tip of Africa.</span></li>
+      <li><b>Jan 1492</b><span>Spain captures Granada, ending the Reconquista. Ferdinand and Isabella can now pay for Columbus.</span></li>
+      <li><b>Aug–Oct 1492</b><span>Columbus sails with the Niña, Pinta, and Santa María. He lands at Guanahaní (San Salvador) in the Bahamas on October 12 and meets the Taíno.</span></li>
+      <li><b>1493</b><span>Columbus's second voyage brings horses, pigs, cattle, and sugarcane to Hispaniola, the start of the Columbian Exchange. Pope Alexander VI draws a line dividing Spanish and Portuguese claims.</span></li>
+      <li><b>1494</b><span>Treaty of Tordesillas moves the line west. Spain gets lands to the west, Portugal to the east (which later gives Portugal Brazil).</span></li>
+      <li><b>1497</b><span>John Cabot sails from Bristol for Henry VII of England and reaches North America (Newfoundland area).</span></li>
+      <li><b>1497–98</b><span>Vasco da Gama (Portugal) sails around Africa to India.</span></li>
+      <li><b>1499–1502</b><span>Amerigo Vespucci sails for Spain (1499) and Portugal (1501) and decides South America is a "New World."</span></li>
+      <li><b>1500</b><span>Cabral claims Brazil for Portugal. Columbus is arrested and sent back to Spain in chains.</span></li>
+      <li><b>1507</b><span>Waldseemüller's map labels the new continent "America" after Vespucci.</span></li>
+      <li><b>1513</b><span>Juan Ponce de León reaches and names La Florida.</span></li>
+      <li><b>1519–1521</b><span>Hernán Cortés conquers the Aztec Empire. Tenochtitlan falls in 1521.</span></li>
+      <li><b>1519–1522</b><span>Magellan's expedition sails around the world. Magellan dies in the Philippines in 1521, and Elcano brings 18 men home in 1522.</span></li>
+      <li><b>1532–1533</b><span>Francisco Pizarro captures and executes the Inca emperor Atahualpa.</span></li>
+      <li><b>1545</b><span>Huge silver deposits found at Potosí (in today's Bolivia), making Spain rich.</span></li>
+    </ol>
+  </div>
+
+  <!-- 1 MOTIVES -->
+  <div class="sec" id="s-motives">
+    <h2><span class="num">SECTION 1</span>Why did Europeans explore?</h2>
+    <div class="must"><b>Memorize</b>God, Gold, and Glory. Plus the push factor: the Ottomans and Italian middlemen controlled the old routes to Asian spices.</div>
+    <div class="tw"><table>
+      <thead><tr><th>Motive</th><th>What it means</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td><b>Gold</b> (economic)</td><td>Spices, silk, and gold from Asia sold for huge profits. A sea route would cut out the middlemen.</td><td>Columbus was promised 10% of all new wealth. Spain later shipped home Aztec gold and Inca silver.</td></tr>
+        <tr><td><b>God</b> (religious)</td><td>Spread Christianity and win converts. Spain had just finished the Reconquista against Muslim rule.</td><td>Columbus's letters and Magellan's baptisms in Cebu. Missionaries came with the conquistadors.</td></tr>
+        <tr><td><b>Glory</b> (fame and power)</td><td>Fame, titles, and land for explorers. Prestige and empire for their kings.</td><td>Columbus wanted the title "Admiral of the Ocean Sea" and the post of viceroy.</td></tr>
+        <tr><td><b>Curiosity</b> (Renaissance)</td><td>The Renaissance spirit of learning, new maps, and science.</td><td>Better maps, printing press spreading travel reports</td></tr>
+      </tbody>
+    </table></div>
+    <ul>
+      <li><b>The push from the east.</b> In 1453 the Ottoman Turks took Constantinople. Overland routes to Asia became harder to use, and Venice and Genoa already controlled the Mediterranean spice trade. Spain and Portugal, on the Atlantic, wanted their own route to Asia.</li>
+      <li><b>Why spices mattered.</b> Pepper, cinnamon, nutmeg, and cloves flavored and helped preserve food, and they were worth more than their weight in gold by the time they reached Europe.</li>
+      <li><b>The Mariners' Museum</b> lists the motives as religion, curiosity, economics, imperial dominance, and riches. It calls the search for a westward route to Asia one of the biggest.</li>
+    </ul>
+    <div class="trap"><b>Trap:</b> "Which motive was most influential?" has no single right answer, but you must <i>pick one and defend it</i> with evidence. Economics (gold) is the easiest to defend: sponsors paid for voyages because they expected profit.</div>
+    <details class="work"><summary>Webquest Q1 · Three motives, and which was most influential?</summary><div>
+      <p>Europeans explored for wealth (spices, gold, and new trade routes to Asia), religion (spreading Christianity), and glory (fame, titles, and empire for explorers and monarchs). The most influential was wealth. Kings like Ferdinand and Isabella and Henry VII paid for voyages because they expected profit, and Columbus's contract promised him 10% of any riches. After 1453 the Ottomans made overland trade harder, so finding a sea route became an economic race.</p></div></details>
+    <details class="work"><summary>Webquest Q4 · Three dangers a sailor faced in 1492, and why accept them?</summary><div>
+      <p>Sailors faced storms and shipwreck, starvation and scurvy (from lack of vitamin C) on long voyages, getting lost because longitude couldn't be measured, disease, and mutiny. Many also feared the unknown ocean. They accepted these risks for pay and a share of any treasure, a chance to rise in society, adventure, religious duty, or because they had few better options at home.</p></div></details>
+  </div>
+
+  <!-- 2 TECH -->
+  <div class="sec" id="s-tech">
+    <h2><span class="num">SECTION 2</span>Technology and the risks of the sea</h2>
+    <p>Long ocean voyages became possible because of better ships, better instruments, and better maps. Many of these came from Arab, Chinese, and Mediterranean sailors and were improved by the Portuguese.</p>
+    <div class="tw"><table>
+      <thead><tr><th>Technology</th><th>What it did</th></tr></thead>
+      <tbody>
+        <tr><td><b>Caravel</b></td><td>Small, fast Portuguese ship. It used <b>lateen (triangular) sails</b> to sail into the wind and <b>square sails</b> for speed with the wind behind it. Its shallow hull could explore coasts and rivers.</td></tr>
+        <tr><td><b>Magnetic compass</b></td><td>Shows direction (north) even when clouds hide the sun and stars. Originally Chinese.</td></tr>
+        <tr><td><b>Astrolabe</b> / mariner's astrolabe</td><td>Measures the angle of the sun or North Star above the horizon to find <b>latitude</b> (how far north or south).</td></tr>
+        <tr><td><b>Quadrant, cross-staff, backstaff</b></td><td>Other tools for measuring the height of the sun or stars. The backstaff let sailors stand with their back to the sun.</td></tr>
+        <tr><td><b>Traverse board</b></td><td>Pegboard for recording speed and direction each half hour, used for "dead reckoning" (estimating position).</td></tr>
+        <tr><td><b>Portolan charts</b> and better maps</td><td>Detailed coastal maps showing ports and compass lines. The printing press spread new maps and reports quickly.</td></tr>
+        <tr><td><b>Sternpost rudder</b></td><td>Rudder at the back of the ship for better steering.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="trap"><b>Trap:</b> The astrolabe finds <b>latitude</b>, not longitude. Longitude couldn't be measured accurately at sea until the 1700s (with accurate clocks), so explorers often didn't know exactly how far east or west they were.</div>
+    <h3>The risks</h3>
+    <ul>
+      <li><b>Scurvy</b>: disease from lack of vitamin C (no fresh fruit or vegetables). Bleeding gums, weakness, death.</li>
+      <li><b>Starvation and thirst</b>: Magellan's crew went 99 days in the Pacific without fresh food, eating leather and sawdust.</li>
+      <li><b>Storms, shipwreck, getting lost</b>, and <b>mutiny</b> (Magellan crushed one in 1520).</li>
+      <li>Violent conflict with peoples they met (Magellan was killed at Mactan).</li>
+    </ul>
+    <details class="work"><summary>Webquest Q3 · Two technologies and how they helped</summary><div>
+      <p>The caravel combined triangular lateen sails, which could sail against the wind, with square sails for speed. That let explorers sail down the African coast and back, and cross the Atlantic. The astrolabe measured the angle of the sun or North Star to find latitude, so sailors could tell how far north or south they were in unfamiliar waters. The magnetic compass showed direction even under cloudy skies.</p></div></details>
+  </div>
+
+  <!-- 3 RIVALRY -->
+  <div class="sec" id="s-rivalry">
+    <h2><span class="num">SECTION 3</span>Spain vs. Portugal: the race and the line</h2>
+    <div class="grid2">
+      <div class="card stack" style="gap:8px"><h3>Portugal went east (around Africa)</h3>
+        <ul><li><b>Prince Henry the Navigator</b> sponsored voyages down Africa's west coast.</li>
+        <li><b>Bartolomeu Dias</b> rounded the Cape of Good Hope in 1488.</li>
+        <li><b>Vasco da Gama</b> reached India in 1498, opening a sea route for spices.</li>
+        <li><b>Pedro Cabral</b> claimed Brazil in 1500.</li></ul></div>
+      <div class="card stack" style="gap:8px"><h3>Spain went west (across the Atlantic)</h3>
+        <ul><li>Portugal turned Columbus down, since it was already close to Asia by going around Africa.</li>
+        <li><b>Ferdinand and Isabella</b> backed Columbus in 1492, right after finishing the Reconquista.</li>
+        <li>Spain then sponsored Magellan, Cortés, Pizarro, and Ponce de León.</li></ul></div>
+    </div>
+    <ul>
+      <li><b>1493, Inter caetera:</b> Pope Alexander VI drew a north–south line in the Atlantic. Spain could claim lands west of it.</li>
+      <li><b>1494, Treaty of Tordesillas:</b> Spain and Portugal agreed to move the line farther west (370 leagues west of the Cape Verde Islands). Lands west went to Spain and lands east to Portugal. That is why <b>Brazil speaks Portuguese</b> and most of Latin America speaks Spanish.</li>
+      <li>Other countries (England, France, the Dutch) ignored the treaty and sent their own explorers, starting with <b>Cabot for England in 1497</b>.</li>
+    </ul>
+    <details class="work"><summary>Webquest Q2 · Why were Spain and Portugal competing, and how did it drive exploration?</summary><div>
+      <p>Both kingdoms faced the Atlantic and were shut out of the Mediterranean spice trade run by Italian cities and the Ottomans. Each wanted its own sea route to Asia and the wealth and prestige that came with it. Portugal pushed down and around Africa (Dias 1488, da Gama 1498), so Spain gambled on Columbus's westward route. Each success pushed the other to sponsor more voyages, and their competing claims had to be settled by the Pope's line (1493) and the Treaty of Tordesillas (1494).</p></div></details>
+  </div>
+
+  <!-- 4 COLUMBUS -->
+  <div class="sec" id="s-columbus">
+    <h2><span class="num">SECTION 4</span>Christopher Columbus and the Taíno</h2>
+    <div class="must"><b>Memorize</b>Genoese sailor · sponsored by Ferdinand and Isabella of Spain · wanted a westward route to Asia · landed October 12, 1492, on Guanahaní (San Salvador), Bahamas · four voyages · died believing he had reached Asia.</div>
+    <ul>
+      <li><b>The plan:</b> sail west across the Atlantic to reach Asia (the "Indies") and its spices. Portugal refused to back him. After years of asking, Spain agreed.</li>
+      <li><b>Why he thought it would work:</b> he believed the Earth was much <b>smaller</b> than it really is and Asia much wider, so Japan would be only a few thousand miles west. He was wrong. The Americas were in the way, and Asia was much farther.</li>
+      <li><b>The deal:</b> if he succeeded he would be knighted, named Admiral of the Ocean Sea and viceroy of new lands, and receive 10% of all new wealth.</li>
+      <li><b>1492:</b> three ships (Niña, Pinta, Santa María) left Spain in August. He reached the Bahamas on October 12, then Cuba and Hispaniola. He called the people "Indians" because he thought he was in the Indies.</li>
+      <li><b>Later voyages:</b> three more (1493, 1498, 1502). The second brought colonists, animals, and plants. In 1500 he was arrested for mismanaging Hispaniola and sent back to Spain in chains. He died in 1506, still believing he had reached Asia.</li>
+      <li><b>Why it mattered anyway:</b> his widely printed letter (17 editions by 1497) made all of Europe aware of the lands. It began lasting contact between the hemispheres, the Columbian Exchange, and European colonization.</li>
+    </ul>
+    <div class="trap"><b>Trap:</b> Educated Europeans did <i>not</i> think the Earth was flat. They knew it was round. Columbus's mistake was its <b>size</b>.</div>
+    <h3>The Taíno</h3>
+    <ul>
+      <li>The Taíno were the most numerous people of the Caribbean, in today's Cuba, Jamaica, Haiti, the Dominican Republic, Puerto Rico, and the Bahamas. They were skilled farmers and navigators with organized political and religious systems, music, and poetry.</li>
+      <li>Columbus claimed their islands for Spain. The Spanish forced the Taíno to mine gold and farm (later through the encomienda system), enslaved some, and punished resistance violently.</li>
+      <li>Disease, forced labor, and violence caused a collapse. Hispaniola's Taíno fell from hundreds of thousands to a few hundred within about 35 years. The Library of Congress says they were close to extinction by 1550.</li>
+      <li>Their words (hammock, canoe, hurricane, tobacco, barbecue) and culture still survive in the Caribbean.</li>
+    </ul>
+    <details class="work"><summary>Webquest Q5 · What was Columbus trying to do, and why did he think it would work?</summary><div>
+      <p>He was trying to reach Asia (the Indies) by sailing west across the Atlantic, to open a direct sea route to its spices and gold for Spain. He believed it would succeed because he badly underestimated the Earth's size and overestimated Asia's width, so he thought Japan lay only a few thousand miles west of Spain.</p></div></details>
+    <details class="work"><summary>Webquest Q6 · How did his mistake affect European ideas, and why was the voyage still important?</summary><div>
+      <p>Because Columbus insisted he had reached Asia, Europeans at first saw the Caribbean as part of the Indies. That's why its people were called "Indians" and the islands the "West Indies." The voyage still mattered hugely. It created permanent contact between Europe and the Americas, set off a wave of Spanish and other European exploration and colonization, and began the Columbian Exchange. Later explorers like Vespucci recognized it as a "New World."</p></div></details>
+    <details class="work"><summary>Webquest Q7 · Effect on the Taíno, and explorer, conqueror, or both?</summary><div>
+      <p>Columbus's arrival was a disaster for the Taíno: Spanish colonists took their land, forced them to mine gold, enslaved some, and brought diseases like smallpox. The population nearly disappeared within decades. <b>Strong position: both.</b> He was a bold explorer whose 1492 voyage connected two hemispheres. As governor of Hispaniola, though, he demanded gold tribute and used forced labor and violence, and he was even arrested in 1500 for mismanagement. Remembering only one side leaves out half the evidence.</p></div></details>
+  </div>
+
+  <!-- 5 EXPLORERS -->
+  <div class="sec" id="s-explorers">
+    <h2><span class="num">SECTION 5</span>Cabot, Vespucci, and Magellan</h2>
+    <div class="tw"><table>
+      <thead><tr><th>Explorer</th><th>Sailed for</th><th>Key facts</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td><b>John Cabot</b> (Giovanni Caboto)</td><td>England (Henry VII)</td><td>Italian navigator living in England. In 1497 he sailed from Bristol in a small ship (the <i>Matthew</i>) with about 18 men and reached North America, probably Newfoundland. He planted the king's banner and, like Columbus, thought he had reached Asia.</td><td>Gave England its first claim to North America, the basis for later English colonies. A diplomat's letter predicted a huge fish trade.</td></tr>
+        <tr><td><b>Amerigo Vespucci</b></td><td>Spain (1499), Portugal (1501)</td><td>Florentine. Sailed along the coast of South America (Brazil to Argentina) and saw how big and far south it went.</td><td>Realized these lands were a separate continent, a <b>"New World" (Mundus Novus)</b>, not Asia. In 1507 the Waldseemüller map named the continent "America" after him.</td></tr>
+        <tr><td><b>Ferdinand Magellan</b> (Fernão de Magalhães)</td><td>Spain (Charles I). He was Portuguese, but Portugal's king refused him three times.</td><td>Left in 1519 with 5 ships and about 200–270 men to reach the Spice Islands by sailing west. Crushed a mutiny, found the <b>Strait of Magellan</b> (Oct 1520), crossed the Pacific (99 days without fresh food). Killed by Lapu-Lapu's forces at Mactan, Philippines, in April 1521. <b>Juan Sebastián Elcano</b> brought the <i>Victoria</i> home in Sept 1522 with only 18 men.</td><td>First circumnavigation of the globe. Proved the world was round <i>and much bigger</i> than Europeans thought, and that the Pacific was huge.</td></tr>
+      </tbody>
+    </table></div>
+    <details class="work"><summary>Webquest Q8 · Who was Cabot, who sponsored him, and why did his voyage matter?</summary><div>
+      <p>John Cabot (Giovanni Caboto) was an Italian navigator sponsored by King Henry VII of England. In 1497 he sailed from Bristol and reached North America, probably Newfoundland or Cape Breton, and claimed it for England. His voyage mattered because it gave England its first claim in North America, which it later used to justify colonies like Jamestown (1607). It also pointed to rich fishing grounds.</p></div></details>
+    <details class="work"><summary>Webquest Q9 · Compare Cabot's and Columbus's goals</summary><div>
+      <p>Both were Italian navigators working for foreign kings, and both wanted to reach Asia's spices by sailing west. Both believed they had succeeded. Columbus sailed farther south for Spain and reached the Caribbean. Cabot took a shorter northern route for England and reached North America. Their voyages pushed England to compete with Spain and Portugal, ignoring the Treaty of Tordesillas, which turned the race into a contest among many European powers.</p></div></details>
+    <details class="work"><summary>Webquest Q10 · What did Vespucci recognize that Columbus didn't?</summary><div>
+      <p>Vespucci recognized that the lands were not part of Asia but a separate continent, a "New World." That changed European geography. Mapmakers began drawing a new landmass between Europe and Asia, and the 1507 Waldseemüller map labeled it "America." It also meant Asia was still far away, which led to later voyages like Magellan's.</p></div></details>
+    <details class="work"><summary>Webquest Q11 · Was it fair to name the continents after Vespucci?</summary><div>
+      <p>Either side works if you defend it. <b>Yes:</b> Vespucci was the one who understood it was a New World, while Columbus died insisting it was Asia. <b>No:</b> Columbus reached it first (1492) and his voyage started lasting contact, while Vespucci's fame came partly from published letters some historians think were exaggerated. Indigenous peoples had their own names for these lands long before either man.</p></div></details>
+    <details class="work"><summary>Webquest Q12 · What was Magellan trying to do, and why does the strait and circumnavigation matter?</summary><div>
+      <p>Magellan wanted to reach the Spice Islands (Moluccas) by sailing west for Spain, proving they could be reached without using Portugal's route around Africa. The Strait of Magellan, at the tip of South America, was a passage from the Atlantic to the Pacific. The expedition's return in 1522 completed the first circumnavigation. It proved the Earth could be sailed around and was far larger than Europeans had believed.</p></div></details>
+    <details class="work"><summary>Webquest Q13 · What happened to the crew, and what does it show about exploration?</summary><div>
+      <p>The voyage was brutal. There was a mutiny in 1520, one ship wrecked and another deserted, and the crew starved and got sick crossing the Pacific. Magellan was killed at Mactan in 1521. Of five ships and about 200–270 men, only the <i>Victoria</i> and 18 men returned under Elcano in 1522. It shows exploration was deadly, uncertain, and costly in human life, even when it succeeded.</p></div></details>
+  </div>
+
+  <!-- 6 CONQUEST -->
+  <div class="sec" id="s-conquest">
+    <h2><span class="num">SECTION 6</span>Conquistadors: Cortés, Pizarro, Ponce de León</h2>
+    <p><b>Conquistadors</b> were Spanish soldier-explorers who conquered lands in the Americas for gold, glory, God, and their king.</p>
+    <h3>Hernán Cortés and the Aztec Empire (1519–1521)</h3>
+    <ul>
+      <li>Landed in Mexico in 1519 with about 500–600 soldiers, horses, and cannons.</li>
+      <li><b>La Malinche (Malintzin)</b>, an Indigenous woman, served as his interpreter and adviser.</li>
+      <li>Allied with the <b>Tlaxcalans</b> and other peoples who hated paying tribute to the Aztecs. Tens of thousands of Indigenous allies fought with him.</li>
+      <li><b>Moctezuma II</b> welcomed him into the capital, Tenochtitlan, in 1519, then was taken hostage. He died in 1520 during fighting.</li>
+      <li>A <b>smallpox</b> epidemic in 1520 killed a huge part of Tenochtitlan's people, including the next emperor. Cortés besieged the city, and it fell in <b>1521</b>. Mexico City was built on its ruins.</li>
+    </ul>
+    <div class="must"><b>Why so few Spaniards won (the big three)</b>1) <b>Indigenous alliances</b> (Tlaxcalans). 2) <b>Disease</b> (smallpox). 3) <b>Military technology</b> (steel swords and armor, guns, cannons, horses). Also: Aztec leaders hesitated at first, and Cortés used hostage-taking.</div>
+    <div class="trap"><b>Trap:</b> The story that the Aztecs thought Cortés was the god Quetzalcoatl was mostly written down after the conquest, and historians debate it. Don't make it your main reason.</div>
+    <h3>Francisco Pizarro and the Inca Empire (1532–1533)</h3>
+    <ul>
+      <li>Arrived in Peru in 1532 with fewer than 200 men.</li>
+      <li>The Inca were already weakened by <b>smallpox</b> (which killed the emperor Huayna Capac) and a <b>civil war</b> between his sons <b>Atahualpa</b> and Huáscar.</li>
+      <li>At <b>Cajamarca</b> (1532) Pizarro ambushed Atahualpa's unarmed escort and captured him. Atahualpa offered a ransom: a room filled with gold and twice over with silver. Pizarro took it and executed him anyway in 1533.</li>
+      <li>The Spanish took the capital, Cuzco, and founded Lima (1535). Inca gold and silver were melted down and shipped to Spain. Huge silver mines at <b>Potosí</b> (1545) used forced Native labor. Inca political power was destroyed and replaced by Spanish rule.</li>
+    </ul>
+    <h3>Juan Ponce de León</h3>
+    <ul>
+      <li>Sailed on Columbus's second voyage (1493). Conquered Puerto Rico and became its first governor (about 1509).</li>
+      <li>In <b>1513</b> he led the first known European expedition to Florida and named it <b>La Florida</b> ("flowery," reached around Easter, the Pascua Florida).</li>
+      <li>The "Fountain of Youth" search is a later legend. He was really after gold, land, and glory.</li>
+      <li>Returned in 1521 to start a colony, was wounded by a Calusa arrow, and died in Cuba.</li>
+    </ul>
+    <details class="work"><summary>Webquest Q14 · How did Cortés defeat the Aztecs?</summary><div>
+      <p>Cortés had only about 500–600 Spaniards, but he won through three factors. First, alliances: the Tlaxcalans and other subject peoples resented Aztec rule and gave him tens of thousands of warriors, and La Malinche helped him negotiate. Second, technology: steel swords, armor, guns, cannons, and horses gave the Spanish an advantage in battle. Third, disease: smallpox swept Tenochtitlan in 1520, killing huge numbers of people and leaders before the final siege in 1521.</p></div></details>
+    <details class="work"><summary>Webquest Q15 · What if Moctezuma had seen the threat?</summary><div>
+      <p>If Moctezuma had attacked Cortés at the coast in 1519, before the Spanish reached Tenochtitlan or built alliances, the small Spanish force might have been destroyed. He could also have offered better terms to the Tlaxcalans and other subject peoples to stop them from joining Cortés. <b>But</b> disease would still have struck in 1520, and more Spanish expeditions would have followed, so conquest might have been delayed rather than prevented.</p></div></details>
+    <details class="work"><summary>Webquest Q16 · How did Pizarro conquer the Inca, and what happened to their wealth and power?</summary><div>
+      <p>Pizarro arrived in 1532 when the Inca were weakened by smallpox and a civil war between Atahualpa and Huáscar. At Cajamarca he captured Atahualpa in a surprise attack, collected a huge ransom of gold and silver, and executed him in 1533. Steel weapons and horses also helped. Afterward the Spanish melted Inca treasure and shipped it to Spain, took over the mines (especially Potosí) using forced labor, and replaced Inca rule with a Spanish viceroyalty, ending the empire's power.</p></div></details>
+    <details class="work"><summary>Webquest Q17 · Who was Ponce de León, and why did Europeans want more territory?</summary><div>
+      <p>Juan Ponce de León was a Spanish conquistador who sailed with Columbus in 1493, conquered and governed Puerto Rico, and in 1513 led the first known European expedition to Florida, which he named. Europeans wanted more land to find gold and silver, grow profitable crops, convert people to Christianity, gain power over rival nations, and win glory and titles.</p></div></details>
+  </div>
+
+  <!-- 7 COLONIES -->
+  <div class="sec" id="s-colonies">
+    <h2><span class="num">SECTION 7</span>Colonization: how empires ran the Americas</h2>
+    <ul>
+      <li><b>Mercantilism</b> (1500s–1700s): the idea that the world has a fixed amount of wealth, measured in gold and silver. Colonies exist to make the home country rich. They send raw materials and buy the home country's finished goods, and they may not trade with anyone else.</li>
+      <li><b>Encomienda system</b>: the Spanish crown gave colonists the right to demand labor and tribute from Native people in exchange for "protection" and teaching them Christianity. In practice it was close to slavery.</li>
+      <li><b>Bartolomé de las Casas</b>: a Spanish priest who had held an encomienda, then condemned Spanish cruelty to Native peoples. His protests helped bring the New Laws of 1542.</li>
+      <li><b>Sugar and the Atlantic slave trade</b>: Columbus brought sugarcane to Hispaniola in 1493. Sugar became the most valuable colonial crop, like oil today. As Native populations died, plantations turned to enslaved Africans. About 12 million Africans were forced across the Atlantic (the <b>Middle Passage</b>) in the <b>triangular trade</b>: European goods to Africa, enslaved people to the Americas, and sugar, tobacco, and silver to Europe.</li>
+      <li><b>Commodification</b>: items Native peoples used for ritual, like tobacco, cacao, and the Inca corn drink chicha, became goods bought and sold for profit.</li>
+      <li><b>Other empires:</b> England, France, and the Dutch also claimed land. England founded Jamestown in 1607, France Quebec in 1608 (fur trade), and the Dutch New Amsterdam in the 1620s.</li>
+    </ul>
+  </div>
+
+  <!-- 8 EXCHANGE -->
+  <div class="sec" id="s-exchange">
+    <h2><span class="num">SECTION 8</span>The Columbian Exchange</h2>
+    <div class="must"><b>Definition</b>The transfer of plants, animals, people, and diseases between the Americas (New World) and Europe, Africa, and Asia (Old World) that began with Columbus's 1492 voyage. Historian Alfred Crosby named it in 1972.</div>
+    <p>The hemispheres had been separated for so long that their crops, animals, and germs developed completely differently. Crosby calls the reconnection one of the most significant ecological events of the last thousand years.</p>
+    <div class="grid2">
+      <div class="card stack" style="gap:8px"><h3>From the Americas → Old World</h3>
+        <p><b>Crops:</b> corn (maize), potato, sweet potato, tomato, cacao (chocolate), vanilla, peanut, chili peppers, squash and pumpkin, pineapple, avocado, cassava (manioc), tobacco</p>
+        <p><b>Animals:</b> turkey, llama, alpaca, guinea pig</p>
+        <p><b>Disease:</b> possibly syphilis (still debated)</p></div>
+      <div class="card stack" style="gap:8px"><h3>From the Old World → Americas</h3>
+        <p><b>Crops:</b> wheat, rice, barley, oats, sugarcane, coffee, bananas, apples, citrus (oranges, lemons), grapes, onions</p>
+        <p><b>Animals:</b> horses, cattle, pigs, sheep, goats, chickens</p>
+        <p><b>Diseases:</b> smallpox, measles, influenza, malaria, yellow fever, chickenpox</p>
+        <p><b>People:</b> European settlers and about 12 million enslaved Africans</p></div>
+    </div>
+    <div class="trap"><b>Trap (from the slides):</b> The <b>turkey</b> is from the Americas, not Europe. <b>Bananas</b>, <b>coffee</b>, and <b>sugarcane</b> are Old World crops, even though they're grown in Latin America today. <b>Tomatoes</b> and <b>potatoes</b> are New World foods, even though they're now central to Italian and Irish cooking.</div>
+    <div class="tw"><table>
+      <thead><tr><th></th><th>Positive effects</th><th>Negative effects</th></tr></thead>
+      <tbody>
+        <tr><td><b>Old World</b></td><td>Potatoes and corn fed millions. They are credited with a large share of Europe's, Africa's, and Asia's population boom after 1700 (corn in China, potatoes in Ireland, cassava in Africa). New foods changed cuisines (tomatoes in Italy, chili in India).</td><td>Dependence on one crop: Ireland's potato famine (1845–49) killed about a million people and drove millions to emigrate. Tobacco addiction.</td></tr>
+        <tr><td><b>New World</b></td><td>Horses transformed Plains Indian life, making buffalo hunting easier and travel faster. Cattle, wheat, and pigs became huge industries (ranching in Texas and Argentina).</td><td>Smallpox and other diseases killed an estimated 80–95% of Native peoples, and Crosby calls germs the crucial factor in their defeat. Sugar plantations drove the Atlantic slave trade. Grazing animals and weeds damaged native ecosystems.</td></tr>
+      </tbody>
+    </table></div>
+    <details class="work"><summary>Slides · New World menu vs. Old World menu (sample answer)</summary><div>
+      <p><b>New World lunch:</b> snack of popcorn (corn) or peanuts. Main dish of turkey with tomato salsa. Side of baked potato or sweet potato and squash. Drink of hot chocolate (cacao and vanilla). Dessert of pineapple or pumpkin.</p>
+      <p><b>Old World lunch:</b> snack of an apple. Main dish of chicken or beef with rice. Side of wheat bread and onions. Drink of coffee or orange juice. Dessert of a banana or a sugar cake.</p>
+      <p><b>Biggest impact on the Old World:</b> the potato, since it fed growing populations. <b>On the New World:</b> the horse (or smallpox, for its terrible effect).</p></div></details>
+    <details class="work"><summary>Webquest Q18 · What was the Columbian Exchange, with two examples and its lasting effect?</summary><div>
+      <p>The Columbian Exchange was the transfer of plants, animals, and diseases between the Eastern and Western Hemispheres after Columbus's 1492 voyage. For example, potatoes and corn went from the Americas to Europe and Asia, while horses and smallpox came to the Americas. It permanently changed both sides. New World crops fed a population boom in the Old World. Old World diseases killed most of the Native population, and horses, cattle, wheat, and sugar plantations (worked by enslaved Africans) reshaped the Americas' economies and environments.</p></div></details>
+  </div>
+
+  <!-- 9 ANALYSIS -->
+  <div class="sec" id="s-analysis">
+    <h2><span class="num">SECTION 9</span>Writing the big answers</h2>
+    <p>The Webquest's hardest questions ask you to <b>take a position and defend it</b>. Use this structure for any "Do you believe…?" or "Who had the greatest impact?" question:</p>
+    <div class="eq wrap-ok"><span class="hi">1 Claim</span>: one clear sentence answering the question. → <span class="hi">2 Evidence</span>: at least two specific facts with names, dates, and places. → <span class="hi">3 Explain</span>: how each fact proves your claim and its long-term consequence. → <span class="hi">4 Counter</span>: one sentence on the other side and why your claim still holds.</div>
+    <details class="work"><summary>Webquest Q19 · Exploration or exploitation?</summary><div>
+      <p><b>Sample claim:</b> European maritime exploration cannot be called mainly positive, because its benefits for Europe came at a devastating cost to Indigenous peoples.</p>
+      <p><b>Evidence:</b> 1) The Taíno of Hispaniola fell from hundreds of thousands to a few hundred within about 35 years of 1492 because of disease, forced labor, and violence. 2) Cortés (1521) and Pizarro (1533) destroyed the Aztec and Inca empires and shipped their gold and silver to Spain. Mines like Potosí used forced Native labor. 3) Sugar plantations led to about 12 million Africans being enslaved.</p>
+      <p><b>Counter:</b> Exploration did expand geographic knowledge (Magellan proved the globe's size), and the Columbian Exchange fed huge populations. But for the people already living in the Americas, it meant conquest and population collapse, so it is better described as exploitation.</p></div></details>
+    <details class="work"><summary>Webquest Q20 · Who had the greatest impact? (sample: Columbus)</summary><div>
+      <p><b>Claim:</b> Columbus had the greatest impact on world history.</p>
+      <p><b>Evidence:</b> 1) His 1492 voyage created permanent contact between the hemispheres. Every later explorer, from Cortés and Pizarro to Ponce de León, who sailed with him in 1493, followed his route. 2) His 1493 voyage began the Columbian Exchange, bringing horses, cattle, and sugarcane to the Americas and sending corn and potatoes to Europe.</p>
+      <p><b>Long-term consequences:</b> the Columbian Exchange reshaped diets and populations worldwide, and colonization led to the Atlantic slave trade and today's Spanish-speaking Americas. <b>Other strong choices:</b> Magellan, for proving the size of the globe and opening Pacific routes. Cortés, for conquering the Aztec Empire and starting Spanish wealth from the Americas.</p></div></details>
+  </div>
+
+  <!-- VOCAB -->
+  <div class="sec" id="s-vocab">
+    <h2><span class="num">VOCABULARY</span>Terms to define</h2>
+    <p>Your teacher's review sheets start with a vocabulary list, so expect these.</p>
+    <div class="tw"><table><tbody>
+      <tr><td><b>Age of Exploration</b></td><td>About 1400–1600, when European nations sent sailors across the oceans to find trade routes and claim land.</td></tr>
+      <tr><td><b>Caravel</b></td><td>Small, fast Portuguese ship with lateen and square sails</td></tr>
+      <tr><td><b>Astrolabe</b></td><td>Instrument that measures the angle of the sun or stars to find latitude</td></tr>
+      <tr><td><b>Latitude / longitude</b></td><td>North–south position / east–west position. Longitude was hard to find at sea.</td></tr>
+      <tr><td><b>Scurvy</b></td><td>Disease caused by lack of vitamin C, common on long voyages</td></tr>
+      <tr><td><b>Circumnavigate</b></td><td>To sail completely around the world (first done by Magellan's expedition, 1519–1522)</td></tr>
+      <tr><td><b>Treaty of Tordesillas</b></td><td>1494 agreement dividing newly found lands between Spain (west) and Portugal (east)</td></tr>
+      <tr><td><b>Conquistador</b></td><td>Spanish soldier-explorer who conquered land in the Americas</td></tr>
+      <tr><td><b>Indigenous</b></td><td>Native to a place. The original inhabitants (Taíno, Aztec, Inca).</td></tr>
+      <tr><td><b>Colony / colonization</b></td><td>Land ruled by a distant country / the process of settling and controlling it</td></tr>
+      <tr><td><b>Mercantilism</b></td><td>Economic system where colonies supply raw materials and buy goods to make the home country rich</td></tr>
+      <tr><td><b>Encomienda</b></td><td>Spanish system giving colonists the right to Native labor and tribute</td></tr>
+      <tr><td><b>Columbian Exchange</b></td><td>Transfer of plants, animals, people, and diseases between the hemispheres after 1492</td></tr>
+      <tr><td><b>Old World / New World</b></td><td>Europe, Africa, and Asia / the Americas</td></tr>
+      <tr><td><b>Smallpox</b></td><td>Old World disease that killed millions of Native Americans with no immunity</td></tr>
+      <tr><td><b>Triangular trade / Middle Passage</b></td><td>Atlantic trade loop of goods, enslaved Africans, and colonial crops / the brutal voyage of enslaved Africans across the Atlantic</td></tr>
+      <tr><td><b>Cash crop</b></td><td>Crop grown to sell, like sugar or tobacco</td></tr>
+      <tr><td><b>Reconquista</b></td><td>Christian reconquest of Spain from Muslim rule, completed in 1492</td></tr>
+    </tbody></table></div>
+  </div>
+
+  <!-- CRAM -->
+  <div class="sec" id="s-cram">
+    <h2><span class="num">MORNING OF THE TEST</span>Cram card</h2>
+    <div class="card stack" style="gap:10px">
+      <p><b>Why:</b> God, Gold, Glory, plus the Ottomans taking Constantinople (1453) and the search for a sea route to spices.</p>
+      <p><b>Tech:</b> caravel (lateen + square sails) · compass (direction) · astrolabe (latitude, not longitude) · portolan charts. <b>Risks:</b> scurvy, storms, starvation, mutiny.</p>
+      <p><b>Portugal east:</b> Henry the Navigator → Dias 1488 (Cape of Good Hope) → da Gama 1498 (India) → Cabral 1500 (Brazil). <b>Line:</b> Pope 1493 → Tordesillas 1494.</p>
+      <p><b>Columbus:</b> Genoese, for Ferdinand and Isabella, Oct 12, 1492, Guanahaní/San Salvador. Thought the Earth was smaller and that he'd reached Asia. Four voyages. Taíno nearly wiped out.</p>
+      <p><b>Cabot</b> 1497 England/Newfoundland · <b>Vespucci</b> "New World," map named America 1507 · <b>Magellan</b> 1519–22, Strait, killed in the Philippines 1521, Elcano + 18 men = first circumnavigation.</p>
+      <p><b>Cortés</b> vs. Aztecs (Moctezuma II, 1519–21): allies + smallpox + steel/guns/horses · <b>Pizarro</b> vs. Inca (Atahualpa, 1532–33): civil war + smallpox + ambush at Cajamarca · <b>Ponce de León</b> Puerto Rico, Florida 1513.</p>
+      <p><b>Colonies:</b> mercantilism · encomienda · las Casas · sugar → slave trade (triangular trade, Middle Passage).</p>
+      <p><b>Exchange:</b> New World gave corn, potato, tomato, cacao, tobacco, turkey. Old World gave horses, cattle, pigs, wheat, rice, sugar, coffee, bananas, smallpox. Turkey = New World!</p>
+      <p class="hand">Essay: claim → two specific examples with dates → long-term consequence → counterargument.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FLASHCARDS ================= -->
+<section class="panel" data-panel="cards" hidden>
+  <div class="stack">
+    <span class="eyebrow">Step 3 · Memorize it</span>
+    <h1>Flashcards</h1>
+    <p class="lede">Say the answer out loud before you flip. Mark "Still learning" to see the card again in this round.</p>
+  </div>
+  <div class="fc-wrap">
+    <div class="row" style="justify-content:space-between"><span class="timer" id="fcCount"></span><button class="btn ghost" id="fcShuffle">Shuffle all</button></div>
+    <button class="fc" id="fc" aria-live="polite"><div class="fc-in"><div class="fc-face front"><span class="eyebrow" id="fcTag"></span><div class="big" id="fcFront"></div><span class="muted" style="font-size:14px">Tap to flip</span></div><div class="fc-face back"><span class="eyebrow">Answer</span><div id="fcBack"></div></div></div></button>
+    <div class="row"><button class="btn ghost" id="fcAgain">Still learning</button><button class="btn" id="fcGot">Got it</button></div>
+  </div>
+</section>
+
+<!-- ================= POST-TEST ================= -->
+<section class="panel" data-panel="post" hidden>
+  <div class="stack">
+    <span class="eyebrow">Step 4 · After studying</span>
+    <h1>Post-test</h1>
+    <p class="lede">Same topics as the pre-test, all new questions. Submit to compare your before and after scores.</p>
+  </div>
+  <div class="stack" id="postQ"></div>
+  <div class="row"><button class="btn" id="postSubmit">Submit post-test</button><button class="btn ghost" id="postReset">Start over</button></div>
+  <div class="stack" id="postResult"></div>
+</section>
+
+<!-- ================= MOCK EXAM ================= -->
+<section class="panel" data-panel="exam" hidden>
+  <div class="stack">
+    <span class="eyebrow">Step 5 · Dress rehearsal</span>
+    <h1>Mock Unit 4 exam</h1>
+    <p class="lede">Five parts in the style of your teacher's reviews and the Webquest: multiple choice, vocabulary, a Columbian Exchange sort, short answers, and one essay. Write full sentences with names, dates, and places.</p>
+    <div class="row"><button class="btn ghost" id="timerBtn">Start timer</button><span class="timer" id="timerOut">Not timed</span></div>
+  </div>
+  <div class="stack" id="examQ"></div>
+  <div class="row"><button class="btn" id="examSubmit">Submit exam</button><button class="btn ghost" id="examReset">Start over</button></div>
+  <div class="stack" id="examResult"></div>
+</section>
+
+</main>
+
+<script>
+(function(){
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem('wh4-'+k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem('wh4-'+k, JSON.stringify(v)); }catch(e){} }
+};
+
+/* ---------- tabs ---------- */
+const tabs = [...document.querySelectorAll('.tab')];
+function show(name){
+  if(!document.querySelector('[data-panel="'+name+'"]')) name = 'plan';
+  tabs.forEach(t => t.setAttribute('aria-selected', t.dataset.tab === name ? 'true' : 'false'));
+  document.querySelectorAll('[data-panel]').forEach(p => p.hidden = p.dataset.panel !== name);
+  store.set('tab', name);
+}
+function jumpTo(el){ if(!el) return; window.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - 70)); }
+function bindJumps(root){
+  root.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); show('guide'); jumpTo(document.getElementById(a.dataset.jump));
+  }));
+}
+tabs.forEach(t => t.addEventListener('click', () => { show(t.dataset.tab); window.scrollTo(0,0); }));
+bindJumps(document);
+const h = (location.hash||'').slice(1);
+show(['plan','pre','guide','cards','post','exam'].includes(h) ? h : store.get('tab','plan'));
+
+/* On phones, multi-column tables become stacked cards labeled with their column names. */
+document.querySelectorAll('.tw').forEach(w=>{
+  const ths=[...w.querySelectorAll('thead th')].map(th=>th.textContent.trim()); if(!ths.length) return;
+  w.classList.add('cards');
+  w.querySelectorAll('tbody tr').forEach(tr=>[...tr.children].forEach((td,i)=>td.setAttribute('data-l', ths[i]||'')));
+});
+
+/* ---------- topics ---------- */
+const TOPICS = {
+  motives:  {name:'Why Europeans explored', sec:'s-motives', can:'Explain God, Gold, Glory, the spice trade, and the fall of Constantinople (1453); pick the strongest motive and defend it'},
+  tech:     {name:'Technology & risks', sec:'s-tech', can:'Explain the caravel, compass, astrolabe, and maps; name the dangers (scurvy, storms, mutiny) and why sailors went anyway'},
+  rivalry:  {name:'Spain vs. Portugal', sec:'s-rivalry', can:'Trace Portugal east (Henry, Dias, da Gama, Cabral) and Spain west; explain the 1493 line and the Treaty of Tordesillas'},
+  columbus: {name:'Columbus & the Taíno', sec:'s-columbus', can:'Give Columbus\'s goal, sponsors, mistake, 1492 landing and four voyages; explain what happened to the Taíno'},
+  explorers:{name:'Cabot, Vespucci, Magellan', sec:'s-explorers', can:'Give each explorer\'s sponsor, voyage, and significance; compare Cabot with Columbus'},
+  conquest: {name:'Conquistadors', sec:'s-conquest', can:'Explain how Cortés beat the Aztecs and Pizarro beat the Inca; identify Ponce de León'},
+  colonies: {name:'Colonization', sec:'s-colonies', can:'Define mercantilism and encomienda; connect sugar to the Atlantic slave trade; name las Casas'},
+  exchange: {name:'Columbian Exchange', sec:'s-exchange', can:'Sort items into Old World / New World; explain positive and negative effects on both sides'},
+  analysis: {name:'Writing the big answers', sec:'s-analysis', can:'Write a claim-evidence-explain answer to "exploration or exploitation?" and "who had the greatest impact?"'}
+};
+const ticks = store.get('ticks', {});
+$('#topicList').innerHTML = Object.entries(TOPICS).map(([k,t]) =>
+  `<div class="topic"><input type="checkbox" id="tk-${k}" data-k="${k}" aria-label="I can do this: ${t.name}" ${ticks[k]?'checked':''}><a href="#${t.sec}" data-jump="${t.sec}"><b>${t.name} →</b><span>${t.can}</span></a></div>`).join('');
+bindJumps($('#topicList'));
+$('#topicList').addEventListener('change', e => { const k = e.target.dataset.k; if(!k) return; ticks[k] = e.target.checked; store.set('ticks', ticks); });
+
+/* ---------- question banks ---------- */
+const PRE = [
+  {t:'motives', q:'Which event in 1453 pushed Europeans to look for a sea route to Asia?', o:['The Ottoman Turks captured Constantinople','Columbus reached the Bahamas','Spain finished the Reconquista','The Treaty of Tordesillas was signed'], a:0, ex:'The Ottoman capture of Constantinople made overland routes to Asian goods harder and more expensive.'},
+  {t:'motives', q:'In "God, Gold, and Glory," what does <i>glory</i> refer to?', o:['Converting people to Christianity','Finding spices and silver','Fame, titles, and power for explorers and their nations','Learning new science'], a:2, ex:'Glory = fame and prestige, like Columbus\'s title "Admiral of the Ocean Sea."'},
+  {t:'tech', q:'Why was the caravel so useful for exploration?', o:['It was powered by oars and steam','It combined lateen (triangular) and square sails, so it could sail into the wind','It could carry over 1,000 people','It was made of iron and could not sink'], a:1, ex:'Lateen sails let caravels sail against the wind; square sails gave speed. Small and shallow, they could explore coasts.'},
+  {t:'tech', q:'Sailors used the astrolabe to find their…', o:['longitude','latitude','ocean depth','wind speed'], a:1, ex:'The astrolabe measured the sun or North Star\'s angle to find latitude. Longitude stayed a problem until the 1700s.'},
+  {t:'rivalry', q:'What did the Treaty of Tordesillas (1494) do?', o:['Ended a war between England and Spain','Gave all of the Americas to Portugal','Divided newly found lands between Spain and Portugal along a line in the Atlantic','Started the Columbian Exchange'], a:2, ex:'Spain got lands west of the line, Portugal lands east, which is why Brazil became Portuguese.'},
+  {t:'rivalry', q:'Which Portuguese explorer first reached India by sailing around Africa (1498)?', o:['Bartolomeu Dias','Vasco da Gama','Pedro Cabral','Ferdinand Magellan'], a:1, ex:'Vasco da Gama reached India in 1498. Dias rounded the Cape of Good Hope (1488); Cabral reached Brazil (1500).'},
+  {t:'columbus', q:'Why did Columbus believe he could reach Asia by sailing west?', o:['He thought the Earth was flat','He thought the Earth was much smaller than it really is','He had a map showing the Americas','Vikings had told him the route'], a:1, ex:'He underestimated the Earth\'s size. Educated Europeans already knew it was round. The flat-Earth story is a myth.'},
+  {t:'columbus', q:'What happened to the Taíno after the Spanish arrived?', o:['They conquered the Spanish colony','Their population collapsed from disease, forced labor, and violence','They moved to Europe','Nothing changed for over a century'], a:1, ex:'Within decades the Taíno of Hispaniola nearly disappeared. The Library of Congress says they were near extinction by 1550.'},
+  {t:'explorers', q:'Why are the Americas named after Amerigo Vespucci?', o:['He reached them before Columbus','He recognized they were a "New World," and a 1507 map named them for him','He was the king of Spain','He conquered the Aztecs'], a:1, ex:'Vespucci argued the lands were a separate continent. Waldseemüller\'s 1507 map labeled it "America."'},
+  {t:'explorers', q:'Magellan\'s expedition (1519–1522) was the first to…', o:['reach India by sea','circumnavigate (sail around) the globe','land in Florida','cross the Atlantic'], a:1, ex:'Magellan died in the Philippines in 1521, but Elcano brought the Victoria home in 1522, completing the first circumnavigation.'},
+  {t:'conquest', q:'Which was NOT a major reason Cortés defeated the Aztec Empire?', o:['Alliances with the Tlaxcalans and other Native peoples','A smallpox epidemic','Steel weapons, guns, and horses','The Aztecs had no army'], a:3, ex:'The Aztecs had a powerful army. Alliances, disease, and technology explain the Spanish victory.'},
+  {t:'colonies', q:'The encomienda system gave Spanish colonists…', o:['the right to Native labor and tribute in exchange for "protection" and religious teaching','free land in Spain','permission to trade with England','a vote in the Spanish government'], a:0, ex:'In practice encomienda was close to slavery, and priests like Bartolomé de las Casas condemned it.'},
+  {t:'exchange', q:'Which item traveled FROM the Americas TO Europe in the Columbian Exchange?', o:['Horse','Wheat','Potato','Smallpox'], a:2, ex:'The potato is from the Andes. Horses, wheat, and smallpox came from the Old World.'},
+  {t:'exchange', q:'Why does the potato matter so much to world history?', o:['It caused smallpox','It boosted population growth in Europe, Africa, and Asia','It was used as money by the Aztecs','It only grew in Spain'], a:1, ex:'Potatoes (and corn) gave huge calories per acre and fed a population boom in the Old World.'},
+  {t:'analysis', q:'Which evidence BEST supports "European exploration was exploitation"?', o:['Magellan found the Strait of Magellan','The Taíno, Aztec, and Inca suffered conquest, forced labor, and population collapse','Vespucci named the New World','Caravels used lateen sails'], a:1, ex:'An exploitation argument needs evidence of harm to Indigenous peoples, like conquest, forced labor, and death.'}
+];
+const POST = [
+  {t:'motives', q:'Why did Europeans want spices so badly?', o:['They were used to build ships','They flavored and helped preserve food and sold for huge profits','They cured smallpox','They were required by the Church'], a:1, ex:'Spices like pepper and cloves were rare and very valuable in Europe.'},
+  {t:'motives', q:'Who sponsored early Portuguese voyages down the West African coast?', o:['Prince Henry the Navigator','King Henry VII','Queen Isabella','Pope Alexander VI'], a:0, ex:'Prince Henry the Navigator (1394–1460) launched Portugal\'s exploration of Africa\'s coast.'},
+  {t:'tech', q:'Scurvy, which killed many sailors, was caused by…', o:['rats on board','drinking salt water','a lack of vitamin C','cold weather'], a:2, ex:'No fresh fruit or vegetables meant no vitamin C, which caused bleeding gums, weakness, and death.'},
+  {t:'tech', q:'Which tool showed direction even when clouds hid the sun and stars?', o:['Astrolabe','Magnetic compass','Portolan chart','Quadrant'], a:1, ex:'The compass points north regardless of weather. It was originally a Chinese invention.'},
+  {t:'rivalry', q:'Because of the Treaty of Tordesillas, which part of South America became Portuguese?', o:['Peru','Mexico','Brazil','Argentina'], a:2, ex:'Brazil sticks out east of the Tordesillas line, so Portugal claimed it (Cabral, 1500).'},
+  {t:'rivalry', q:'Bartolomeu Dias (1488) is important because he…', o:['reached the Caribbean','rounded the southern tip of Africa (Cape of Good Hope)','circled the globe','conquered the Inca'], a:1, ex:'Dias proved ships could sail around Africa into the Indian Ocean, opening the way for da Gama.'},
+  {t:'columbus', q:'Who paid for Columbus\'s 1492 voyage?', o:['King Manuel I of Portugal','Henry VII of England','Ferdinand and Isabella of Spain','The city of Genoa'], a:2, ex:'After Portugal refused him, Spain\'s Catholic monarchs agreed in 1492.'},
+  {t:'columbus', q:'Why did Columbus call the Taíno "Indians"?', o:['They told him they were from India','He believed he had reached the Indies (Asia)','It was their own name','The Pope named them'], a:1, ex:'Columbus thought he was in Asia, so he called the islands the Indies and the people Indians.'},
+  {t:'explorers', q:'John Cabot sailed for which country in 1497?', o:['Spain','Portugal','France','England'], a:3, ex:'Cabot sailed from Bristol for Henry VII and reached North America, giving England its first claim.'},
+  {t:'explorers', q:'After Magellan was killed, who led the last ship home in 1522?', o:['Juan Sebastián Elcano','Hernán Cortés','Vasco da Gama','Amerigo Vespucci'], a:0, ex:'Elcano commanded the Victoria back to Spain with 18 survivors.'},
+  {t:'conquest', q:'Pizarro captured which Inca emperor at Cajamarca in 1532?', o:['Moctezuma II','Atahualpa','Huáscar','Pachacuti'], a:1, ex:'Atahualpa paid a room of gold as ransom but was executed in 1533. Moctezuma II was Aztec.'},
+  {t:'conquest', q:'Juan Ponce de León is best known for…', o:['conquering the Aztecs','the first known European expedition to Florida (1513)','sailing around Africa','naming America'], a:1, ex:'He also conquered and governed Puerto Rico. The Fountain of Youth is a later legend.'},
+  {t:'colonies', q:'Under mercantilism, colonies existed to…', o:['govern themselves','trade freely with any nation','supply raw materials and buy finished goods to make the home country rich','send soldiers to Asia'], a:2, ex:'Mercantilism measured wealth in gold and silver and used colonies to build the mother country\'s power.'},
+  {t:'exchange', q:'What was the biggest cause of the Native American population collapse after 1492?', o:['Old World diseases like smallpox','Famine from potatoes','Volcanic eruptions','Wars with Asia'], a:0, ex:'Native peoples had no immunity, and estimates are 80–95% population loss.'},
+  {t:'analysis', q:'Which evidence BEST supports "Columbus should be remembered as both explorer and conqueror"?', o:['He was born in Genoa','He opened lasting contact between hemispheres AND forced the Taíno into labor and tribute','He sailed three ships','He died in 1506'], a:1, ex:'A "both" answer needs one piece of evidence for each side.'}
+];
+
+const EXAM = [
+  {part:'I', title:'Multiple choice', blurb:'One best answer each.', items:[
+    {type:'mc', t:'motives', q:'The Reconquista ended in January 1492 when Spain captured…', o:['Lisbon','Granada','Constantinople','Tenochtitlan'], a:1, ex:'With Granada taken, Ferdinand and Isabella could afford to back Columbus that same year.'},
+    {type:'mc', t:'motives', q:'Spain and Portugal wanted their own sea route to Asia mainly because…', o:['Italian and Ottoman middlemen controlled the old spice routes and raised prices','they wanted to reach Antarctica','the Pope ordered them to stay home','Asia had invaded Europe'], a:0, ex:'Cutting out the middlemen meant huge profits on spices.'},
+    {type:'mc', t:'tech', q:'Portolan charts were…', o:['star maps for finding longitude','detailed coastal maps showing ports and compass directions','ship logs of daily food','Aztec calendars'], a:1, ex:'Portolans mapped coastlines and compass bearings between ports.'},
+    {type:'mc', t:'tech', q:'Which measurement was hardest for sailors in the 1400s–1500s?', o:['Latitude','Longitude','Direction','Time of day'], a:1, ex:'Longitude needed accurate clocks, which weren\'t available until the 1700s.'},
+    {type:'mc', t:'rivalry', q:'The 1493 line dividing Spanish and Portuguese claims was issued by…', o:['King Henry VII','Pope Alexander VI','Prince Henry the Navigator','Moctezuma II'], a:1, ex:'The papal bull Inter caetera (1493). The Treaty of Tordesillas moved the line in 1494.'},
+    {type:'mc', t:'columbus', q:'Columbus first landed in October 1492 on…', o:['Florida','Mexico','Guanahaní (San Salvador) in the Bahamas','Newfoundland'], a:2, ex:'He met the Taíno there on October 12, 1492.'},
+    {type:'mc', t:'columbus', q:'In 1500 Columbus was…', o:['made king of Hispaniola','arrested and sent back to Spain in chains for mismanaging the colony','killed in the Philippines','awarded the first circumnavigation'], a:1, ex:'He was charged with maladministration and lost his governorship.'},
+    {type:'mc', t:'explorers', q:'Which explorer realized South America was a separate continent?', o:['Columbus','Cabot','Vespucci','Ponce de León'], a:2, ex:'Vespucci called it a "New World" (Mundus Novus).'},
+    {type:'mc', t:'explorers', q:'The Strait of Magellan connects…', o:['the Mediterranean and the Atlantic','the Atlantic and the Pacific at the tip of South America','Spain and Africa','the Caribbean and the Gulf of Mexico'], a:1, ex:'Magellan found it in October 1520.'},
+    {type:'mc', t:'conquest', q:'La Malinche (Malintzin) helped Cortés by…', o:['leading the Aztec army','interpreting and advising him, helping him build alliances','building his ships','bringing smallpox vaccines'], a:1, ex:'She was an Indigenous woman who served as interpreter and adviser.'},
+    {type:'mc', t:'conquest', q:'When Pizarro arrived in 1532, the Inca Empire was already weakened by…', o:['a civil war between Atahualpa and Huáscar and a smallpox epidemic','an Aztec invasion','a Portuguese blockade','a long drought only'], a:0, ex:'Disease killed the emperor Huayna Capac, and his sons fought for the throne.'},
+    {type:'mc', t:'colonies', q:'Bartolomé de las Casas was…', o:['a conquistador who conquered Peru','a Spanish priest who condemned the abuse of Native peoples','the first governor of Florida','a Portuguese navigator'], a:1, ex:'His protests helped bring the New Laws of 1542.'},
+    {type:'mc', t:'colonies', q:'Why did Caribbean sugar plantations lead to the Atlantic slave trade?', o:['Sugar could only be grown in Africa','Plantations needed huge labor forces, and Native populations had collapsed','Enslaved people were paid well','The Treaty of Tordesillas required it'], a:1, ex:'Sugar was the most valuable colonial crop, and colonists forced about 12 million Africans across the Atlantic.'},
+    {type:'mc', t:'exchange', q:'Which pair BOTH came from the Old World to the Americas?', o:['Corn and tomatoes','Horses and wheat','Turkeys and potatoes','Cacao and tobacco'], a:1, ex:'Corn, tomatoes, turkeys, potatoes, cacao, and tobacco are all New World.'},
+    {type:'mc', t:'exchange', q:'Historian Alfred Crosby argued the crucial factor in Native Americans\' defeat was…', o:['European bravery','germs (diseases)','better farming','the printing press'], a:1, ex:'Crosby: disease, not people, plants, or animals, was the decisive factor.'}
+  ]},
+  {part:'II', title:'Vocabulary', blurb:'Match each term to its definition. Each letter is used once.', items:[
+    {type:'match', t:'colonies', q:'Choose the letter of the correct definition for each term.',
+      defs:['Small, fast ship with lateen and square sails','Instrument that finds latitude from the sun or stars','1494 agreement dividing new lands between Spain and Portugal','Spanish soldier-explorer who conquered land in the Americas','Spanish system giving colonists Native labor and tribute','Colonies supply raw materials and buy goods to enrich the home country','To sail completely around the world','Disease caused by lack of vitamin C','Native to a place; the original inhabitants','Transfer of plants, animals, and diseases between hemispheres after 1492'],
+      terms:[['Mercantilism',5],['Conquistador',3],['Columbian Exchange',9],['Astrolabe',1],['Scurvy',7],['Treaty of Tordesillas',2],['Indigenous',8],['Caravel',0],['Circumnavigate',6],['Encomienda',4]],
+      ex:'Review the vocabulary table at the end of the study guide.'}
+  ]},
+  {part:'III', title:'Columbian Exchange sort', blurb:'Like the drag-and-drop slide: where was each one found BEFORE 1492?', items:[
+    {type:'sort', t:'exchange', q:'Mark each item New World (the Americas) or Old World (Europe, Africa, Asia).',
+      items:[['Tomato','N'],['Horse','O'],['Turkey','N'],['Banana','O'],['Corn (maize)','N'],['Rice','O'],['Potato','N'],['Apple','O'],['Llama','N'],['Sugarcane','O'],['Cacao (chocolate)','N'],['Smallpox','O'],['Pineapple','N'],['Coffee','O'],['Tobacco','N'],['Wheat','O']],
+      ex:'Watch the traps: turkey is New World; bananas, coffee, and sugarcane are Old World.'}
+  ]},
+  {part:'IV', title:'Short answer', blurb:'Answer in 3–5 complete sentences with specific names, dates, and places. After submitting, tick the key points you included.', items:[
+    {type:'sa', t:'motives', q:'Identify three reasons European nations began exploring in the 1400s. Which was most influential? Explain.',
+      model:'Europeans explored for wealth (spices, gold, a sea route to Asia), religion (spreading Christianity), and glory (fame and empire). Wealth was most influential: monarchs funded voyages expecting profit (Columbus was promised 10% of new wealth), and after the Ottomans took Constantinople in 1453 a sea route to spices became an economic race.',
+      points:['Names three motives (e.g., God, Gold, Glory)','Picks one as most influential','Supports it with a specific example','Mentions the spice trade / Ottoman control (1453) or a sponsor\'s profit motive']},
+    {type:'sa', t:'tech', q:'Explain two technologies that made long ocean voyages possible.',
+      model:'The caravel used lateen (triangular) sails to sail into the wind plus square sails for speed, letting explorers go down Africa and across the Atlantic. The astrolabe measured the sun or North Star\'s angle to find latitude. The magnetic compass showed direction even in cloudy weather.',
+      points:['Names a first technology correctly','Explains what it did','Names a second technology correctly','Explains what it did (e.g., astrolabe = latitude)']},
+    {type:'sa', t:'columbus', q:'How did Columbus\'s arrival affect the Taíno people?',
+      model:'The Spanish claimed Taíno lands, forced the Taíno to mine gold and farm (encomienda), enslaved some, and used violence against resistance. Old World diseases like smallpox spread. Hispaniola\'s Taíno fell from hundreds of thousands to a few hundred within decades, and they were near extinction by 1550.',
+      points:['Loss of land / Spanish claims','Forced labor or enslavement','Disease (e.g., smallpox)','Population collapse with a time frame or figure']},
+    {type:'sa', t:'explorers', q:'Compare John Cabot\'s goals with Christopher Columbus\'s.',
+      model:'Both were Italian navigators working for foreign kings who wanted to reach Asia\'s spices by sailing west, and both thought they had. Columbus sailed for Spain (Ferdinand and Isabella) in 1492 and reached the Caribbean. Cabot sailed for England (Henry VII) in 1497 and reached North America (Newfoundland). Their voyages drew England into competition with Spain and Portugal.',
+      points:['Similar goal: route to Asia / spices','Columbus: Spain, 1492, Caribbean','Cabot: England (Henry VII), 1497, North America','Effect on European competition']},
+    {type:'sa', t:'conquest', q:'How did Francisco Pizarro conquer the Inca Empire, and what happened to its wealth and power?',
+      model:'Pizarro arrived in 1532 with under 200 men while the Inca were weakened by smallpox and a civil war between Atahualpa and Huáscar. He ambushed and captured Atahualpa at Cajamarca, took a ransom of gold and silver, and executed him in 1533. Inca gold and silver were shipped to Spain, mines like Potosí used forced labor, and Spanish rule replaced the Inca government.',
+      points:['Civil war and/or smallpox weakened the Inca','Capture of Atahualpa at Cajamarca (1532)','Ransom and execution (1533)','Wealth shipped to Spain / Inca power ended']},
+    {type:'sa', t:'explorers', q:'What happened during Magellan\'s expedition, and what does it reveal about the dangers of exploration?',
+      model:'Magellan left Spain in 1519 with five ships to reach the Spice Islands by sailing west. He crushed a mutiny, lost ships to wreck and desertion, found the Strait of Magellan (1520), and crossed the Pacific with no fresh food for 99 days. He was killed at Mactan in the Philippines in 1521. Only the Victoria and 18 men returned under Elcano in 1522. Exploration was deadly and uncertain even when it succeeded.',
+      points:['Goal: Spice Islands by sailing west, for Spain','Strait of Magellan / Pacific crossing hardships','Magellan killed in the Philippines (1521)','Only 18 men / 1 ship returned (Elcano, 1522)']}
+  ]},
+  {part:'V', title:'Essay', blurb:'Choose ONE prompt. Plan for 2 minutes, then write a full paragraph or two.', items:[
+    {type:'sa', t:'analysis', q:'<b>Choose one:</b><br>(A) Can European maritime exploration be considered a positive development when you examine its consequences for Indigenous peoples? Use at least two specific examples.<br>(B) Of Columbus, Cabot, Vespucci, Magellan, Cortés, Pizarro, and Ponce de León, who had the greatest impact on world history? Include two accomplishments and their long-term consequences.',
+      model:'<b>(A) sample:</b> Exploration was mainly exploitation for Indigenous peoples. The Taíno of Hispaniola nearly vanished within decades of 1492 from disease, forced labor, and violence. Cortés (1521) and Pizarro (1533) destroyed the Aztec and Inca empires and shipped their gold and silver to Spain, using forced labor in mines like Potosí. Although the Columbian Exchange fed growing populations in the Old World and exploration expanded geographic knowledge, these benefits went to Europeans while Native peoples lost 80–95% of their population.<br><b>(B) sample:</b> Columbus had the greatest impact. His 1492 voyage created permanent contact between the hemispheres, and his 1493 voyage began the Columbian Exchange (horses, cattle, and sugarcane to the Americas; corn and potatoes to Europe). Long term, this reshaped world diets and populations and led to colonization and the Atlantic slave trade.',
+      points:['Clear claim that answers the prompt','First specific example with name/date','Second specific example with name/date','Explains long-term consequences','Addresses the other side (counterargument)','Organized, in your own words']}
+  ]}
+];
+
+/* Shuffle answer choices with a fixed seed so the right answer isn't always in the same spot, and saved answers still line up after a reload. */
+function seeded(n){ let x = n % 233280; return ()=>{ x = (x*9301 + 49297) % 233280; return x/233280; }; }
+function mix(bank, base){
+  bank.forEach((it,k)=>{
+    if(!it.o) return;
+    const r = seeded(base + k*7919), idx = it.o.map((_,i)=>i);
+    for(let i=idx.length-1;i>0;i--){ const j=Math.floor(r()*(i+1)); [idx[i],idx[j]]=[idx[j],idx[i]]; }
+    it.o = idx.map(i=>it.o[i]); it.a = idx.indexOf(it.a);
+  });
+}
+mix(PRE, 101); mix(POST, 202); EXAM.forEach((p,pi)=>mix(p.items, 303 + pi*1000));
+
+/* ---------- rendering ---------- */
+function head(n, t){ return `<div class="qh"><span class="qn">${n}</span><span class="tag">${TOPICS[t].name}</span></div>`; }
+function renderMC(item, n, name){
+  return `<div class="q" data-type="mc">${head(n,item.t)}<p class="stem">${item.q}</p>
+    <div class="opts">${item.o.map((o,i)=>`<label class="opt"><input type="radio" name="${name}" id="${name}-${i}" value="${i}"><span>${o}</span></label>`).join('')}</div><div class="fbx"></div></div>`;
+}
+function renderSA(item, n, name){
+  return `<div class="q" data-type="sa">${head(n,item.t)}<p class="stem">${item.q}</p><textarea id="${name}" aria-label="your answer"></textarea><div class="fbx"></div></div>`;
+}
+const L = 'ABCDEFGHIJ';
+function renderMatch(item, n, name){
+  return `<div class="q" data-type="match">${head(n,item.t)}<p class="stem">${item.q}</p>
+    <ol class="defs">${item.defs.map((d,i)=>`<li><b>${L[i]}</b> ${d}</li>`).join('')}</ol>
+    <div class="matchgrid">${item.terms.map(([term],i)=>`<label class="mrow" id="${name}-r${i}"><span>${term}</span><select id="${name}-${i}" aria-label="definition for ${term}"><option value="">—</option>${item.defs.map((_,j)=>`<option value="${j}">${L[j]}</option>`).join('')}</select></label>`).join('')}</div><div class="fbx"></div></div>`;
+}
+function renderSort(item, n, name){
+  return `<div class="q" data-type="sort">${head(n,item.t)}<p class="stem">${item.q}</p>
+    <div class="sortgrid">${item.items.map(([thing],i)=>`<div class="srow" id="${name}-r${i}"><span>${thing}</span><div class="seg"><label><input type="radio" name="${name}-${i}" value="N"><span>New World</span></label><label><input type="radio" name="${name}-${i}" value="O"><span>Old World</span></label></div></div>`).join('')}</div><div class="fbx"></div></div>`;
+}
+
+/* pre/post */
+function setupTest(key, bank, qEl, subBtn, resetBtn, resEl){
+  qEl.innerHTML = bank.map((it,i)=>renderMC(it, String(i+1).padStart(2,'0'), key+'q'+i)).join('');
+  const saved = store.get(key+'-answers', null);
+  if(saved){ saved.forEach((v,i)=>{ if(v!==null){ const r = document.getElementById(key+'q'+i+'-'+v); if(r) r.checked = true; } }); }
+  qEl.addEventListener('change', ()=> store.set(key+'-answers', bank.map((_,i)=>{ const c = qEl.querySelector(`input[name="${key}q${i}"]:checked`); return c ? +c.value : null; })));
+  function grade(){
+    const cards = [...qEl.querySelectorAll('.q')]; let right = 0; const byT = {};
+    bank.forEach((it,i)=>{
+      const c = qEl.querySelector(`input[name="${key}q${i}"]:checked`); const pick = c ? +c.value : null; const ok = pick === it.a; if(ok) right++;
+      byT[it.t] = byT[it.t] || [0,0]; byT[it.t][1]++; if(ok) byT[it.t][0]++;
+      cards[i].querySelectorAll('.opt').forEach((o,j)=>{ o.classList.toggle('right', j===it.a); o.classList.toggle('wrong', j===pick && !ok); });
+      cards[i].querySelector('.fbx').innerHTML = `<div class="fb ${ok?'ok':'no'}"><b>${ok?'Correct':(pick===null?'Not answered':'Not quite')}</b>${it.ex}</div>`;
+    });
+    const res = {right, total:bank.length, byT}; store.set(key+'-result', res); showResult(key, res, resEl);
+  }
+  subBtn.addEventListener('click', ()=>{ grade(); jumpTo(resEl); });
+  resetBtn.addEventListener('click', ()=>{
+    store.set(key+'-answers', null); store.set(key+'-result', null);
+    qEl.querySelectorAll('input').forEach(i=>i.checked=false);
+    qEl.querySelectorAll('.opt').forEach(o=>o.classList.remove('right','wrong'));
+    qEl.querySelectorAll('.fbx').forEach(f=>f.innerHTML=''); resEl.innerHTML=''; window.scrollTo(0,0);
+  });
+  if(store.get(key+'-result', null) && saved) grade();
+}
+function pctColor(p){ return p>=.8 ? 'var(--good)' : p>=.5 ? 'var(--warn)' : 'var(--bad)'; }
+function topicBars(byT, asPct){
+  return `<div class="card stack" style="gap:12px"><h3>By topic</h3><div class="bars">${Object.entries(byT).map(([t,v])=>{ const p=v[1]?v[0]/v[1]:0; return `<div class="brow"><a href="#${TOPICS[t].sec}" data-jump="${TOPICS[t].sec}">${TOPICS[t].name}</a><div class="track"><div class="fill" style="width:${Math.max(p*100,3)}%;background:${pctColor(p)}"></div></div><span class="pct">${asPct?Math.round(p*100)+'%':v[0]+'/'+v[1]}</span></div>`; }).join('')}</div></div>`;
+}
+function showResult(key, res, el){
+  const pct = res.right/res.total;
+  const other = key==='post' ? store.get('pre-result', null) : null;
+  const weak = Object.entries(res.byT).filter(([,v])=>v[0]<v[1]).map(([t])=>t);
+  el.innerHTML = `<h2>${key==='pre'?'Pre-test':'Post-test'} results</h2>
+    <div class="score"><div class="s"><div class="v" style="color:${pctColor(pct)}">${res.right}/${res.total}</div><div class="l">${Math.round(pct*100)} % correct</div></div>
+    ${other ? `<div class="s"><div class="v">${other.right}/${other.total}</div><div class="l">Pre-test score</div></div><div class="s"><div class="v" style="color:${res.right>=other.right?'var(--good)':'var(--bad)'}">${res.right-other.right>=0?'+':''}${res.right-other.right}</div><div class="l">Change since the pre-test</div></div>` : ''}</div>
+    ${topicBars(res.byT, false)}
+    ${weak.length ? `<div class="fb info"><b>Study these first</b>${weak.map(t=>`<a href="#${TOPICS[t].sec}" data-jump="${TOPICS[t].sec}">${TOPICS[t].name}</a>`).join(' · ')}</div>` : `<div class="fb ok"><b>Perfect score</b>${key==='pre'?'Still read the guide. The real test will ask for written explanations too.':'Go take the mock exam.'}</div>`}
+    <div class="row"><button class="btn" data-go="${key==='pre'?'guide':'exam'}">${key==='pre'?'Go to the study guide':'Go to the mock exam'}</button></div>`;
+  bindJumps(el);
+  el.querySelector('[data-go]').addEventListener('click', e=>{ show(e.target.dataset.go); window.scrollTo(0,0); });
+}
+setupTest('pre', PRE, $('#preQ'), $('#preSubmit'), $('#preReset'), $('#preResult'));
+setupTest('post', POST, $('#postQ'), $('#postSubmit'), $('#postReset'), $('#postResult'));
+
+/* exam */
+(function(){
+  const el = $('#examQ'); let n = 0, html = ''; const flat = [];
+  EXAM.forEach(part=>{
+    html += `<div class="part-h"><span class="eyebrow">Part ${part.part}</span><h2>${part.title}</h2><p class="muted">${part.blurb}</p></div>`;
+    part.items.forEach(it=>{
+      n++; const name='ex'+n, num=String(n).padStart(2,'0'); flat.push({...it, name, part:part.part});
+      html += it.type==='mc' ? renderMC(it,num,name) : it.type==='match' ? renderMatch(it,num,name) : it.type==='sort' ? renderSort(it,num,name) : renderSA(it,num,name);
+    });
+  });
+  el.innerHTML = html;
+  const cards = [...el.querySelectorAll('.q')];
+
+  const saved = store.get('exam-answers', {});
+  flat.forEach(it=>{
+    const v = saved[it.name]; if(v===undefined || v===null) return;
+    if(it.type==='mc'){ const r=document.getElementById(it.name+'-'+v); if(r) r.checked=true; }
+    else if(it.type==='match'){ v.forEach((x,i)=>{ const s=document.getElementById(it.name+'-'+i); if(s && x!==null) s.value=x; }); }
+    else if(it.type==='sort'){ v.forEach((x,i)=>{ if(x){ const r=el.querySelector(`input[name="${it.name}-${i}"][value="${x}"]`); if(r) r.checked=true; } }); }
+    else { const i=document.getElementById(it.name); if(i) i.value=v; }
+  });
+  function save(){
+    const a = {};
+    flat.forEach(it=>{
+      if(it.type==='mc'){ const c=el.querySelector(`input[name="${it.name}"]:checked`); a[it.name]=c?+c.value:null; }
+      else if(it.type==='match'){ a[it.name]=it.terms.map((_,i)=>{ const s=document.getElementById(it.name+'-'+i).value; return s===''?null:s; }); }
+      else if(it.type==='sort'){ a[it.name]=it.items.map((_,i)=>{ const c=el.querySelector(`input[name="${it.name}-${i}"]:checked`); return c?c.value:null; }); }
+      else a[it.name]=document.getElementById(it.name).value;
+    });
+    store.set('exam-answers', a);
+  }
+  el.addEventListener('input', save);
+  el.addEventListener('change', e=>{ if(!e.target.closest('.points')) save(); });
+
+  const saTicks = store.get('exam-sa', {});
+  function grade(){
+    flat.forEach((it,i)=>{
+      const card = cards[i], fb = card.querySelector('.fbx');
+      if(it.type==='mc'){
+        const c=el.querySelector(`input[name="${it.name}"]:checked`); const pick=c?+c.value:null; const ok = pick===it.a; it.got=ok?1:0; it.max=1;
+        card.querySelectorAll('.opt').forEach((o,j)=>{ o.classList.toggle('right', j===it.a); o.classList.toggle('wrong', j===pick && !ok); });
+        fb.innerHTML = `<div class="fb ${ok?'ok':'no'}"><b>${ok?'Correct':(pick===null?'Not answered':'Not quite')}</b>${it.ex}</div>`;
+      } else if(it.type==='match'){
+        it.max = it.terms.length; it.got = 0; const misses = [];
+        it.terms.forEach(([term, ans], j)=>{
+          const v = document.getElementById(it.name+'-'+j).value; const ok = v!=='' && +v===ans; if(ok) it.got++; else misses.push(`${term} = ${L[ans]}`);
+          const row = document.getElementById(it.name+'-r'+j); row.classList.toggle('right', ok); row.classList.toggle('wrong', !ok);
+        });
+        fb.innerHTML = `<div class="fb ${misses.length?'no':'ok'}"><b>${it.got}/${it.max} correct</b>${misses.length?'Fix: '+misses.join(' · ')+'. ':''}${it.ex}</div>`;
+      } else if(it.type==='sort'){
+        it.max = it.items.length; it.got = 0; const misses = [];
+        it.items.forEach(([thing, ans], j)=>{
+          const c = el.querySelector(`input[name="${it.name}-${j}"]:checked`); const ok = c && c.value===ans; if(ok) it.got++; else misses.push(`${thing} (${ans==='N'?'New':'Old'} World)`);
+          const row = document.getElementById(it.name+'-r'+j); row.classList.toggle('right', !!ok); row.classList.toggle('wrong', !ok);
+        });
+        fb.innerHTML = `<div class="fb ${misses.length?'no':'ok'}"><b>${it.got}/${it.max} correct</b>${misses.length?'Missed: '+misses.join(' · ')+'. ':''}${it.ex}</div>`;
+      } else {
+        it.max = it.points.length; const t = saTicks[it.name] || [];
+        fb.innerHTML = `<div class="fb info"><b>Model answer</b>${it.model}<div class="points"><span class="eyebrow" style="margin-top:6px">Tick each key point your answer included</span>${it.points.map((p,j)=>`<label><input type="checkbox" id="${it.name}-pt${j}" data-q="${it.name}" data-j="${j}" ${t[j]?'checked':''}><span>${p}</span></label>`).join('')}</div></div>`;
+        it.got = it.points.filter((_,j)=>t[j]).length;
+      }
+    });
+    summary();
+  }
+  el.addEventListener('change', e=>{
+    const cb = e.target; if(!cb.dataset.q) return;
+    const arr = saTicks[cb.dataset.q] = saTicks[cb.dataset.q] || [];
+    arr[+cb.dataset.j] = cb.checked; store.set('exam-sa', saTicks);
+    const it = flat.find(f=>f.name===cb.dataset.q); it.got = it.points.filter((_,j)=>arr[j]).length; summary();
+  });
+  function summary(){
+    const parts = {}; let got=0, max=0; const byT = {};
+    flat.forEach(it=>{ parts[it.part]=parts[it.part]||[0,0]; parts[it.part][0]+=it.got; parts[it.part][1]+=it.max; got+=it.got; max+=it.max;
+      byT[it.t]=byT[it.t]||[0,0]; byT[it.t][0]+=it.got; byT[it.t][1]+=it.max; });
+    const pct = got/max, letter = pct>=.9?'A':pct>=.8?'B':pct>=.7?'C':pct>=.6?'D':'F';
+    const weak = Object.entries(byT).filter(([,v])=>v[0]/v[1]<.8).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1]).map(([t])=>t);
+    $('#examResult').innerHTML = `<h2>Exam results</h2>
+      <div class="score"><div class="s"><div class="v" style="color:${pctColor(pct)}">${Math.round(pct*100)} %</div><div class="l">${got} of ${max} points · about a ${letter}</div></div>
+      ${Object.entries(parts).map(([p,v])=>`<div class="s"><div class="v" style="font-size:26px">${v[0]}/${v[1]}</div><div class="l">Part ${p}</div></div>`).join('')}</div>
+      <p class="muted">Short answers and the essay count only after you tick their key points above.</p>
+      ${topicBars(byT, true)}
+      ${weak.length?`<div class="fb info"><b>Reread before bed</b>${weak.map(t=>`<a href="#${TOPICS[t].sec}" data-jump="${TOPICS[t].sec}">${TOPICS[t].name}</a>`).join(' · ')}</div>`:`<div class="fb ok"><b>You're ready</b>Read the cram card tomorrow morning and get some sleep.</div>`}`;
+    bindJumps($('#examResult'));
+    store.set('exam-graded', true);
+  }
+  $('#examSubmit').addEventListener('click', ()=>{ grade(); stopTimer(); jumpTo($('#examResult')); });
+  $('#examReset').addEventListener('click', ()=>{
+    store.set('exam-answers', {}); store.set('exam-sa', {}); store.set('exam-graded', false);
+    Object.keys(saTicks).forEach(k=>delete saTicks[k]);
+    el.querySelectorAll('input[type=radio]').forEach(i=>i.checked=false);
+    el.querySelectorAll('textarea').forEach(i=>i.value='');
+    el.querySelectorAll('select').forEach(s=>s.value='');
+    el.querySelectorAll('.opt, .mrow, .srow').forEach(o=>o.classList.remove('right','wrong'));
+    el.querySelectorAll('.fbx').forEach(f=>f.innerHTML=''); $('#examResult').innerHTML=''; window.scrollTo(0,0);
+  });
+  if(store.get('exam-graded', false)) grade();
+
+  let t0=null, iv=null;
+  function stopTimer(){ if(iv){ clearInterval(iv); iv=null; $('#timerBtn').textContent='Start timer'; } }
+  $('#timerBtn').addEventListener('click', ()=>{
+    if(iv){ stopTimer(); return; }
+    t0 = Date.now(); $('#timerBtn').textContent='Stop timer';
+    iv = setInterval(()=>{ const s=Math.floor((Date.now()-t0)/1000); $('#timerOut').textContent = `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')} elapsed · aim for under 55:00`; }, 1000);
+  });
+})();
+
+/* ---------- flashcards ---------- */
+const CARDS = [
+  ['motives','God, Gold, and Glory','The three big motives: spread Christianity; wealth from spices, gold, and trade; fame and power.'],
+  ['motives','1453','The Ottoman Turks capture Constantinople, making overland trade routes to Asia harder and pricier.'],
+  ['motives','Why were spices so valuable?','They flavored and helped preserve food, were rare in Europe, and passed through many middlemen.'],
+  ['motives','Reconquista (ended 1492)','Christian reconquest of Spain from Muslim rule. It ended when Granada fell, freeing Spain to back Columbus.'],
+  ['tech','Caravel','Small, fast Portuguese ship with lateen (triangular) sails to sail into the wind and square sails for speed.'],
+  ['tech','Astrolabe','Measures the angle of the sun or North Star to find latitude.'],
+  ['tech','Magnetic compass','Shows direction (north) even in cloudy weather. Originally Chinese.'],
+  ['tech','Why was longitude a problem?','It needs accurate clocks at sea, which didn\'t exist until the 1700s.'],
+  ['tech','Scurvy','Disease from lack of vitamin C on long voyages: bleeding gums, weakness, death.'],
+  ['rivalry','Prince Henry the Navigator','Portuguese prince who sponsored voyages down Africa\'s west coast in the 1400s.'],
+  ['rivalry','Bartolomeu Dias','Portugal, 1488: rounded the Cape of Good Hope (southern tip of Africa).'],
+  ['rivalry','Vasco da Gama','Portugal, 1497–98: first to reach India by sailing around Africa.'],
+  ['rivalry','Pedro Cabral','Portugal, 1500: claimed Brazil.'],
+  ['rivalry','Treaty of Tordesillas','1494. Spain and Portugal split new lands along a line in the Atlantic: Spain west, Portugal east (Brazil).'],
+  ['columbus','Columbus\'s sponsors','Ferdinand and Isabella of Spain (after Portugal said no).'],
+  ['columbus','Columbus\'s big mistake','He thought the Earth was much smaller and that Asia was a few thousand miles west. Not that it was flat!'],
+  ['columbus','October 12, 1492','Columbus lands on Guanahaní (San Salvador) in the Bahamas and meets the Taíno.'],
+  ['columbus','Columbus\'s ships (1492)','Niña, Pinta, Santa María'],
+  ['columbus','What happened to Columbus in 1500?','Arrested for mismanaging Hispaniola and sent back to Spain in chains.'],
+  ['columbus','The Taíno','Most numerous Caribbean people. Collapsed from disease, forced labor, and violence, and were near extinction by 1550.'],
+  ['explorers','John Cabot','Italian sailing for England\'s Henry VII. 1497, reached North America (Newfoundland) and gave England its claim.'],
+  ['explorers','Amerigo Vespucci','Florentine. Realized South America was a "New World." Map of 1507 named it America.'],
+  ['explorers','Ferdinand Magellan','Portuguese sailing for Spain. 1519, sailed west for the Spice Islands; killed in the Philippines in 1521.'],
+  ['explorers','Juan Sebastián Elcano','Brought the Victoria home in 1522 with 18 men, completing the first circumnavigation.'],
+  ['explorers','Strait of Magellan','Passage at the tip of South America connecting the Atlantic and Pacific (found 1520).'],
+  ['conquest','Hernán Cortés','Conquered the Aztec Empire, 1519–1521. Tenochtitlan fell in 1521.'],
+  ['conquest','Three reasons Cortés won','Indigenous allies (Tlaxcalans), smallpox, and steel/guns/horses.'],
+  ['conquest','Moctezuma II','Aztec emperor who received Cortés in 1519, was taken hostage, and died in 1520.'],
+  ['conquest','La Malinche','Indigenous woman who was Cortés\'s interpreter and adviser.'],
+  ['conquest','Francisco Pizarro','Conquered the Inca. Captured Atahualpa at Cajamarca in 1532 and executed him in 1533.'],
+  ['conquest','Why were the Inca already weak in 1532?','Smallpox and a civil war between Atahualpa and Huáscar.'],
+  ['conquest','Juan Ponce de León','Governed Puerto Rico. 1513, first known European expedition to Florida (named La Florida).'],
+  ['colonies','Mercantilism','Wealth = gold and silver. Colonies supply raw materials and buy finished goods to enrich the home country.'],
+  ['colonies','Encomienda','Spanish colonists got Native labor and tribute in exchange for "protection" and religious teaching.'],
+  ['colonies','Bartolomé de las Casas','Spanish priest who condemned the abuse of Native peoples.'],
+  ['colonies','Triangular trade','Goods to Africa → enslaved Africans to the Americas (Middle Passage) → sugar, tobacco, silver to Europe.'],
+  ['exchange','Columbian Exchange','Transfer of plants, animals, people, and diseases between the hemispheres after 1492. Named by Alfred Crosby (1972).'],
+  ['exchange','New World → Old World (name 6)','Corn, potato, tomato, cacao, tobacco, turkey (also peanuts, chili peppers, squash, pineapple, llama).'],
+  ['exchange','Old World → New World (name 6)','Horses, cattle, pigs, wheat, rice, sugarcane (also coffee, bananas, apples, smallpox).'],
+  ['exchange','Turkey: Old or New World?','New World! (A common trap.)'],
+  ['exchange','Bananas and coffee: Old or New World?','Old World. They came to the Americas after 1492.'],
+  ['exchange','Biggest killer of Native Americans','Old World diseases, especially smallpox. An estimated 80–95% population loss.'],
+  ['exchange','Positive effect on the Old World','Potatoes and corn fed a population boom in Europe, Africa, and Asia.'],
+  ['exchange','How did horses change the Americas?','Plains Indians used them to hunt buffalo and travel far faster.'],
+  ['analysis','Essay formula','Claim → two specific examples (names, dates) → long-term consequences → counterargument.']
+];
+(function(){
+  let deck = [...CARDS.keys()], i = 0, done = 0; const fc = $('#fc');
+  function shuffle(){ deck = [...CARDS.keys()]; for(let k=deck.length-1;k>0;k--){ const j=Math.floor(Math.random()*(k+1)); [deck[k],deck[j]]=[deck[j],deck[k]]; } i=0; done=0; draw(); }
+  function draw(){
+    fc.classList.remove('flip');
+    if(i>=deck.length){ $('#fcTag').textContent='Round complete'; $('#fcFront').textContent='You got every card. Shuffle to go again.'; $('#fcBack').textContent=''; $('#fcCount').textContent=`${done} / ${CARDS.length} learned`; return; }
+    const c = CARDS[deck[i]];
+    $('#fcTag').textContent = TOPICS[c[0]].name; $('#fcFront').innerHTML = c[1]; $('#fcBack').innerHTML = c[2];
+    $('#fcCount').textContent = `${done} / ${CARDS.length} learned · ${deck.length - i} left`;
+  }
+  fc.addEventListener('click', ()=> fc.classList.toggle('flip'));
+  $('#fcGot').addEventListener('click', ()=>{ if(i<deck.length){ done++; i++; draw(); } });
+  $('#fcAgain').addEventListener('click', ()=>{ if(i<deck.length){ deck.push(deck[i]); i++; draw(); } });
+  $('#fcShuffle').addEventListener('click', shuffle);
+  draw();
+})();
+})();
+</script>
+</html>
